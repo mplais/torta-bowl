@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-16T06:03:54.088Z",
+ "updated": "2026-12-16T08:50:41.771Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 0,
-     "proj": 133.84,
+     "proj": 129.14,
      "result": "",
      "players": [
       {
@@ -137,18 +137,6 @@
        "pts": 0,
        "proj": 9.84,
        "inj": ""
-      },
-      {
-       "name": "Panthers",
-       "pos": "DEF",
-       "slot": "DEF",
-       "nfl": "CAR",
-       "game": "Sun 10:00 AM vs Cin",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 4.7,
-       "inj": ""
       }
      ]
     },
@@ -157,7 +145,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 0,
-     "proj": 114.42,
+     "proj": 114.47,
      "result": "",
      "players": [
       {
@@ -425,7 +413,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 136.48,
+     "proj": 136.49,
      "result": "",
      "players": [
       {
