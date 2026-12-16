@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-16T20:05:21.353Z",
+ "updated": "2026-12-16T22:03:09.646Z",
  "byes": [
   {
    "seed": 11,
@@ -52,7 +52,7 @@
        "stats": "",
        "pts": 0,
        "proj": 18.67,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "T. Allgeier",
@@ -425,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 137.14,
+     "proj": 137.13,
      "result": "",
      "players": [
       {
