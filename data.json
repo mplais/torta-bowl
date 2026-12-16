@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-16T12:05:20.377Z",
+ "updated": "2026-12-16T16:10:21.889Z",
  "byes": [
   {
    "seed": 11,
@@ -137,6 +137,18 @@
        "pts": 0,
        "proj": 9.84,
        "inj": ""
+      },
+      {
+       "name": "Packers",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "GB",
+       "game": "Sun 10:00 AM vs Mia",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
       }
      ]
     },
@@ -145,7 +157,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 0,
-     "proj": 114.47,
+     "proj": 116.66,
      "result": "",
      "players": [
       {
@@ -413,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 136.05,
+     "proj": 137.26,
      "result": "",
      "players": [
       {
