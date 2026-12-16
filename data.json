@@ -1,0 +1,594 @@
+{
+ "title": "Torta Bowl",
+ "league": "Meda Boys",
+ "week": 15,
+ "updated": "2026-12-16T00:25:05.212Z",
+ "byes": [
+  {
+   "seed": 11,
+   "team": "GayVeyon Henderson",
+   "realName": "PL"
+  },
+  {
+   "seed": 12,
+   "team": "Dyke Lanes",
+   "realName": "Louis"
+  }
+ ],
+ "games": [
+  {
+   "week": 15,
+   "game": 1,
+   "status": "Upcoming",
+   "kickoff": "Thu 5:15 PM",
+   "sides": [
+    {
+     "seed": 7,
+     "team": "Pass Me The Puka",
+     "realName": "Jaber",
+     "points": 0,
+     "proj": 115.8,
+     "result": "",
+     "players": [
+      {
+       "name": "J. Goff",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "DET",
+       "game": "Sun 5:20 PM @ Min",
+       "stats": "",
+       "pts": 0,
+       "proj": 16.38,
+       "inj": ""
+      },
+      {
+       "name": "T. Pollard",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "TEN",
+       "game": "Sun 10:00 AM vs Ind",
+       "stats": "",
+       "pts": 0,
+       "proj": 18.03,
+       "inj": ""
+      },
+      {
+       "name": "I. Pacheco",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "DET",
+       "game": "Sun 5:20 PM @ Min",
+       "stats": "",
+       "pts": 0,
+       "proj": 2.73,
+       "inj": ""
+      },
+      {
+       "name": "J. Chase",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "CIN",
+       "game": "Sun 10:00 AM @ Car",
+       "stats": "",
+       "pts": 0,
+       "proj": 19.7,
+       "inj": ""
+      },
+      {
+       "name": "L. McConkey",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "LAC",
+       "game": "Thu 5:15 PM vs Sf",
+       "stats": "",
+       "pts": 0,
+       "proj": 12.99,
+       "inj": ""
+      },
+      {
+       "name": "G. Helm",
+       "pos": "TE",
+       "slot": "TE",
+       "nfl": "TEN",
+       "game": "Sun 10:00 AM vs Ind",
+       "stats": "",
+       "pts": 0,
+       "proj": 6.68,
+       "inj": ""
+      },
+      {
+       "name": "M. Gesicki",
+       "pos": "TE",
+       "slot": "W/R/T",
+       "nfl": "CIN",
+       "game": "Sun 10:00 AM @ Car",
+       "stats": "",
+       "pts": 0,
+       "proj": 6.76,
+       "inj": ""
+      },
+      {
+       "name": "M. Golden",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "GB",
+       "game": "Sun 10:00 AM vs Mia",
+       "stats": "",
+       "pts": 0,
+       "proj": 18.02,
+       "inj": ""
+      },
+      {
+       "name": "E. Pineiro",
+       "pos": "K",
+       "slot": "K",
+       "nfl": "SF",
+       "game": "Thu 5:15 PM @ Lac",
+       "stats": "",
+       "pts": 0,
+       "proj": 9.82,
+       "inj": ""
+      },
+      {
+       "name": "Panthers",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "CAR",
+       "game": "Sun 10:00 AM vs Cin",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      }
+     ]
+    },
+    {
+     "seed": 10,
+     "team": "Yes Coach",
+     "realName": "Perri",
+     "points": 0,
+     "proj": 112.68,
+     "result": "",
+     "players": [
+      {
+       "name": "S. Darnold",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "SEA",
+       "game": "Sat 2:00 PM @ Phi",
+       "stats": "",
+       "pts": 0,
+       "proj": 16.19,
+       "inj": ""
+      },
+      {
+       "name": "O. Gordon II",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "MIA",
+       "game": "Sun 10:00 AM @ Gb",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": "D"
+      },
+      {
+       "name": "D. Sampson",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "CLE",
+       "game": "Sun 10:00 AM @ Nyg",
+       "stats": "",
+       "pts": 0,
+       "proj": 7.47,
+       "inj": ""
+      },
+      {
+       "name": "D. Metcalf",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "PIT",
+       "game": "Sun 10:00 AM vs Bal",
+       "stats": "",
+       "pts": 0,
+       "proj": 10.61,
+       "inj": ""
+      },
+      {
+       "name": "K. Mumpfield",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "LAR",
+       "game": "Sun 1:25 PM vs Dal",
+       "stats": "",
+       "pts": 0,
+       "proj": 11.11,
+       "inj": ""
+      },
+      {
+       "name": "B. Bowers",
+       "pos": "TE",
+       "slot": "TE",
+       "nfl": "LV",
+       "game": "Sun 1:25 PM vs Den",
+       "stats": "",
+       "pts": 0,
+       "proj": 16.53,
+       "inj": ""
+      },
+      {
+       "name": "G. Wilson",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "NYJ",
+       "game": "Sun 1:05 PM @ Ari",
+       "stats": "",
+       "pts": 0,
+       "proj": 14.91,
+       "inj": ""
+      },
+      {
+       "name": "R. Dowdle",
+       "pos": "RB",
+       "slot": "W/R/T",
+       "nfl": "PIT",
+       "game": "Sun 10:00 AM vs Bal",
+       "stats": "",
+       "pts": 0,
+       "proj": 7.53,
+       "inj": ""
+      },
+      {
+       "name": "W. Reichard",
+       "pos": "K",
+       "slot": "K",
+       "nfl": "MIN",
+       "game": "Sun 5:20 PM vs Det",
+       "stats": "",
+       "pts": 0,
+       "proj": 10.29,
+       "inj": ""
+      },
+      {
+       "name": "Seahawks",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "SEA",
+       "game": "Sat 2:00 PM @ Phi",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "game": 2,
+   "status": "Upcoming",
+   "kickoff": "Thu 5:15 PM",
+   "sides": [
+    {
+     "seed": 8,
+     "team": "Prevent D",
+     "realName": "Drew",
+     "points": 0,
+     "proj": 137.91,
+     "result": "",
+     "players": [
+      {
+       "name": "P. Mahomes",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "KC",
+       "game": "Mon 5:15 PM vs Ne",
+       "stats": "",
+       "pts": 0,
+       "proj": 19.88,
+       "inj": "Q"
+      },
+      {
+       "name": "B. Corum",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "LAR",
+       "game": "Sun 1:25 PM vs Dal",
+       "stats": "",
+       "pts": 0,
+       "proj": 20.49,
+       "inj": ""
+      },
+      {
+       "name": "B. Robinson",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "ATL",
+       "game": "Sun 10:00 AM @ Was",
+       "stats": "",
+       "pts": 0,
+       "proj": 18.84,
+       "inj": ""
+      },
+      {
+       "name": "D. Moore",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "BUF",
+       "game": "Sat 5:20 PM vs Chi",
+       "stats": "",
+       "pts": 0,
+       "proj": 13.38,
+       "inj": ""
+      },
+      {
+       "name": "G. Pickens",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "DAL",
+       "game": "Sun 1:25 PM @ Lar",
+       "stats": "",
+       "pts": 0,
+       "proj": 14.66,
+       "inj": ""
+      },
+      {
+       "name": "T. Kelce",
+       "pos": "TE",
+       "slot": "TE",
+       "nfl": "KC",
+       "game": "Mon 5:15 PM vs Ne",
+       "stats": "",
+       "pts": 0,
+       "proj": 12.01,
+       "inj": ""
+      },
+      {
+       "name": "A. Jones Sr.",
+       "pos": "RB",
+       "slot": "W/R/T",
+       "nfl": "MIN",
+       "game": "Sun 5:20 PM vs Det",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      },
+      {
+       "name": "B. Hall",
+       "pos": "RB",
+       "slot": "W/R/T",
+       "nfl": "NYJ",
+       "game": "Sun 1:05 PM @ Ari",
+       "stats": "",
+       "pts": 0,
+       "proj": 13.33,
+       "inj": ""
+      },
+      {
+       "name": "J. Myers",
+       "pos": "K",
+       "slot": "K",
+       "nfl": "SEA",
+       "game": "Sat 2:00 PM @ Phi",
+       "stats": "",
+       "pts": 0,
+       "proj": 9.55,
+       "inj": ""
+      },
+      {
+       "name": "Bears",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "CHI",
+       "game": "Sat 5:20 PM @ Buf",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "team": "Injured Reserve",
+     "realName": "Christian",
+     "points": 0,
+     "proj": 136.58,
+     "result": "",
+     "players": [
+      {
+       "name": "C. Stroud",
+       "pos": "QB",
+       "slot": "QB",
+       "nfl": "HOU",
+       "game": "Sun 10:00 AM vs Jax",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      },
+      {
+       "name": "Z. Charbonnet",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "SEA",
+       "game": "Sat 2:00 PM @ Phi",
+       "stats": "",
+       "pts": 0,
+       "proj": 14.69,
+       "inj": ""
+      },
+      {
+       "name": "C. Brown",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "CIN",
+       "game": "Sun 10:00 AM @ Car",
+       "stats": "",
+       "pts": 0,
+       "proj": 13.43,
+       "inj": ""
+      },
+      {
+       "name": "J. Jefferson",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "MIN",
+       "game": "Sun 5:20 PM vs Det",
+       "stats": "",
+       "pts": 0,
+       "proj": 19.79,
+       "inj": ""
+      },
+      {
+       "name": "R. Rice",
+       "pos": "WR",
+       "slot": "WR",
+       "nfl": "KC",
+       "game": "Mon 5:15 PM vs Ne",
+       "stats": "",
+       "pts": 0,
+       "proj": 12.11,
+       "inj": ""
+      },
+      {
+       "name": "G. Kittle",
+       "pos": "TE",
+       "slot": "TE",
+       "nfl": "SF",
+       "game": "Thu 5:15 PM @ Lac",
+       "stats": "",
+       "pts": 0,
+       "proj": 14.22,
+       "inj": ""
+      },
+      {
+       "name": "S. Diggs",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "WAS",
+       "game": "Sun 10:00 AM vs Atl",
+       "stats": "",
+       "pts": 0,
+       "proj": 12.65,
+       "inj": ""
+      },
+      {
+       "name": "D. Swift",
+       "pos": "RB",
+       "slot": "W/R/T",
+       "nfl": "CHI",
+       "game": "Sat 5:20 PM @ Buf",
+       "stats": "",
+       "pts": 0,
+       "proj": 13.01,
+       "inj": "Q"
+      },
+      {
+       "name": "C. Little",
+       "pos": "K",
+       "slot": "K",
+       "nfl": "JAX",
+       "game": "Sun 10:00 AM @ Hou",
+       "stats": "",
+       "pts": 0,
+       "proj": 10.3,
+       "inj": ""
+      },
+      {
+       "name": "Vikings",
+       "pos": "DEF",
+       "slot": "DEF",
+       "nfl": "MIN",
+       "game": "Sun 5:20 PM vs Det",
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "inj": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "game": 1,
+   "status": "Upcoming",
+   "kickoff": "",
+   "sides": [
+    {
+     "seed": null,
+     "team": "Loser of 7/10",
+     "realName": "",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    },
+    {
+     "seed": 12,
+     "team": "Dyke Lanes",
+     "realName": "Louis",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "game": 2,
+   "status": "Upcoming",
+   "kickoff": "",
+   "sides": [
+    {
+     "seed": null,
+     "team": "Loser of 8/9",
+     "realName": "",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    },
+    {
+     "seed": 11,
+     "team": "GayVeyon Henderson",
+     "realName": "PL",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "game": 1,
+   "status": "Upcoming",
+   "kickoff": "",
+   "sides": [
+    {
+     "seed": null,
+     "team": "Loser of Wk 16 Game 1",
+     "realName": "",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    },
+    {
+     "seed": null,
+     "team": "Loser of Wk 16 Game 2",
+     "realName": "",
+     "points": null,
+     "proj": null,
+     "result": "",
+     "players": []
+    }
+   ]
+  }
+ ]
+}
