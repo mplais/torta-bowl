@@ -128,7 +128,7 @@ document.querySelectorAll('.g').forEach(el=>el.onclick=()=>{location.hash=el.dat
 if(D.updated){const d=new Date(D.updated);$('#upd').textContent='Updated '+d.toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
 route()}
 function pside(p,rt){if(!p)return '<div></div>';const inj=p.inj?'<span class="inj">'+esc(p.inj)+'</span>':'';
-const pts='<span class="pv">'+(num(p.pts)===null?'–':f2(p.pts))+'</span>',pj='<span class="pj2">'+(num(p.proj)===null?'':f2(p.proj))+'</span>';
+const pts='<span class="pv">'+(p.pre||num(p.pts)===null?'—':f2(p.pts))+'</span>',pj='<span class="pj2">'+(num(p.proj)===null?'':f2(p.proj))+'</span>';
 return '<div class="pl'+(rt?' rt':'')+'"><div class="l1"><span class="pn">'+esc(p.name)+inj+'</span>'+pts+'</div>'+
 '<div class="l2"><span class="pp"><span class="'+esc(p.pos)+'">'+esc(p.pos)+'</span> • '+esc(p.nfl||'')+'</span>'+pj+'</div>'+
 '<div class="pg">'+esc(p.game||'')+'</div><div class="st">'+esc(p.stats||'')+'</div></div>'}
