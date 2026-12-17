@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-17T16:03:28.445Z",
+ "updated": "2026-12-17T18:03:54.579Z",
  "byes": [
   {
    "seed": 11,
@@ -157,7 +157,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 0,
-     "proj": 116.97,
+     "proj": 116.96,
      "result": "",
      "players": [
       {
@@ -425,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 137.36,
+     "proj": 137.87,
      "result": "",
      "players": [
       {
@@ -525,15 +525,15 @@
        "inj": ""
       },
       {
-       "name": "C. Little",
+       "name": "K. Fairbairn",
        "pos": "K",
        "slot": "K",
-       "nfl": "JAX",
-       "game": "Sun 10:00 AM @ Hou",
+       "nfl": "HOU",
+       "game": "Sun 10:00 AM vs Jax",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.3,
+       "proj": 9.87,
        "inj": ""
       },
       {
