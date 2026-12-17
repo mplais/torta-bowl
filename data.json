@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-17T02:04:14.704Z",
+ "updated": "2026-12-17T04:04:31.666Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 0,
-     "proj": 129.14,
+     "proj": 138.02,
      "result": "",
      "players": [
       {
@@ -39,7 +39,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.93,
+       "proj": 16.75,
        "inj": ""
       },
       {
@@ -51,7 +51,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.67,
+       "proj": 18.69,
        "inj": "Q"
       },
       {
@@ -63,7 +63,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.59,
+       "proj": 8.86,
        "inj": ""
       },
       {
@@ -75,7 +75,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.26,
+       "proj": 20.61,
        "inj": ""
       },
       {
@@ -87,7 +87,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.85,
+       "proj": 13.98,
        "inj": ""
       },
       {
@@ -111,7 +111,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.84,
+       "proj": 6.88,
        "inj": ""
       },
       {
@@ -123,7 +123,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.01,
+       "proj": 17.98,
        "inj": ""
       },
       {
@@ -135,7 +135,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.84,
+       "proj": 9.78,
        "inj": ""
       },
       {
@@ -147,7 +147,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": null,
+       "proj": 8.34,
        "inj": ""
       }
      ]
@@ -157,7 +157,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 0,
-     "proj": 117.37,
+     "proj": 117.32,
      "result": "",
      "players": [
       {
@@ -169,7 +169,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.92,
+       "proj": 18.86,
        "inj": ""
       },
       {
@@ -181,7 +181,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.13,
+       "proj": 8.58,
        "inj": ""
       },
       {
@@ -193,7 +193,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.23,
+       "proj": 8.39,
        "inj": ""
       },
       {
@@ -205,7 +205,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.75,
+       "proj": 11.39,
        "inj": ""
       },
       {
@@ -217,7 +217,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.46,
+       "proj": 12.6,
        "inj": "Q"
       },
       {
@@ -229,7 +229,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.96,
+       "proj": 15.61,
        "inj": "Q"
       },
       {
@@ -241,7 +241,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.42,
+       "proj": 14.45,
        "inj": ""
       },
       {
@@ -253,7 +253,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.12,
+       "proj": 8.03,
        "inj": ""
       },
       {
@@ -265,7 +265,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.35,
+       "proj": 10.37,
        "inj": ""
       },
       {
@@ -277,7 +277,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.08,
+       "proj": 9.09,
        "inj": ""
       }
      ]
@@ -295,7 +295,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 136.15,
+     "proj": 137.42,
      "result": "",
      "players": [
       {
@@ -307,7 +307,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.32,
+       "proj": 18.68,
        "inj": "Q"
       },
       {
@@ -319,7 +319,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.88,
+       "proj": 19.33,
        "inj": ""
       },
       {
@@ -331,7 +331,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.73,
+       "proj": 18.96,
        "inj": ""
       },
       {
@@ -343,7 +343,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.07,
+       "proj": 14.23,
        "inj": ""
       },
       {
@@ -355,7 +355,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.91,
+       "proj": 14.84,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.24,
+       "proj": 12.05,
        "inj": ""
       },
       {
@@ -379,7 +379,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.23,
+       "proj": 10.46,
        "inj": ""
       },
       {
@@ -391,7 +391,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.8,
+       "proj": 13.97,
        "inj": ""
       },
       {
@@ -415,7 +415,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.1,
+       "proj": 5.03,
        "inj": ""
       }
      ]
@@ -425,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 137.24,
+     "proj": 137.23,
      "result": "",
      "players": [
       {
@@ -437,7 +437,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.86,
+       "proj": 18.65,
        "inj": ""
       },
       {
@@ -449,7 +449,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.86,
+       "proj": 16.2,
        "inj": ""
       },
       {
@@ -461,7 +461,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.89,
+       "proj": 15.2,
        "inj": ""
       },
       {
@@ -473,7 +473,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.51,
+       "proj": 19.46,
        "inj": ""
       },
       {
@@ -485,7 +485,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.61,
+       "proj": 10.87,
        "inj": ""
       },
       {
@@ -497,7 +497,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.11,
+       "proj": 14.21,
        "inj": ""
       },
       {
@@ -509,7 +509,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.95,
+       "proj": 12.84,
        "inj": ""
       },
       {
@@ -521,7 +521,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.37,
+       "proj": 13.15,
        "inj": ""
       },
       {
@@ -533,7 +533,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.46,
+       "proj": 9.3,
        "inj": ""
       },
       {
@@ -545,7 +545,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.96,
+       "proj": 7.36,
        "inj": ""
       }
      ]
