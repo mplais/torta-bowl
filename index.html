@@ -110,25 +110,37 @@ if(sd<0.01)return pa>pb?100:pa<pb?0:50;return 100*phi((pa-pb)/sd)}
 function wpStyle(x){const t=Math.min(Math.abs(x-50)/50,1);const c=x>=50?'107,214,107':'255,92,97';
 return 'background:rgba('+c+','+(0.08+0.62*t).toFixed(2)+');color:'+(t>0.55?'#0f1218':'var(--tx)')}
 function pct(x){return Math.round(x)+'%'}
+// Projection colors (Yahoo style). While a game is on, the live projection is
+// green above the original projection and red below. Once it's over, the
+// original projection shows uncolored and the points get the win % shading:
+// 50% at the original projection, greener toward double it, redder toward 0.
+function pdone(p){return /^Final/.test(p.game||'')}
+function upDn(v,o){v=num(v);o=num(o);if(v===null||o===null)return '';return v>o+0.004?'color:var(--win)':v<o-0.004?'color:var(--loss)':''}
+function sum0(s){const P=s.players||[];if(!P.length)return null;let t=0;for(const p of P){const x=num(p.proj0);if(x===null)return null;t+=x}return t}
+function tproj(g,s){const o=sum0(s);if(g.status==='Final'&&o!==null)return {v:o,st:''};return {v:s.proj,st:g.status==='Live'&&o!==null?upDn(s.proj,o):''}}
 function nextOpp(g){const G=D.games||[];let o=null;
 if(g.week===15){const n=G.find(x=>x.week===16&&x.game===g.game);o=n&&n.sides[1]}
 else if(g.week===16){const n=G.find(x=>x.week===17&&x.game===1);o=n&&n.sides[g.game===1?1:0]}
 if(!o)return '';const t=o.seed?'('+o.seed+') '+(o.realName||o.team):String(o.team||'').replace('Loser of Wk 16 Game','loser of Game');return 'Loser plays '+t}
 function stat(g){if(g.status==='Live')return '<span class="live">Live</span>';if(g.status==='Final')return 'Final';return esc(g.kickoff||'')}
-function sideRow(s,wp){if(!s.seed&&!s.realName&&!s.points)return '<div class="r"><span class="sd"></span><div class="nm ph">'+esc(s.team)+'</div></div>';
-return '<div class="r '+cls(s)+'"><span class="sd">'+esc(s.seed||'')+'</span><div class="nm"><div class="tn">'+esc(s.team)+'</div><div class="rn">'+esc(s.realName)+'</div></div><div class="sc"><div class="pt">'+(num(s.points)===null?'–':f2(s.points))+'</div><div class="pj">'+(num(s.proj)===null?'':f2(s.proj))+(wp==null?'':'<span class="wp" style="'+wpStyle(wp)+'">'+pct(wp)+'</span>')+'</div></div></div>'}
+function sideRow(s,wp,g){const tp=tproj(g||{},s);if(!s.seed&&!s.realName&&!s.points)return '<div class="r"><span class="sd"></span><div class="nm ph">'+esc(s.team)+'</div></div>';
+return '<div class="r '+cls(s)+'"><span class="sd">'+esc(s.seed||'')+'</span><div class="nm"><div class="tn">'+esc(s.team)+'</div><div class="rn">'+esc(s.realName)+'</div></div><div class="sc"><div class="pt">'+(num(s.points)===null?'–':f2(s.points))+'</div><div class="pj"><span style="'+tp.st+'">'+(num(tp.v)===null?'':f2(tp.v))+'</span>'+(wp==null?'':'<span class="wp" style="'+wpStyle(wp)+'">'+pct(wp)+'</span>')+'</div></div></div>'}
 function render(){if(!D)return;$('#lg').textContent=SITE.repo==='torta-bowl'?'':(D.league||'');const ws=weeks();if(!ws.includes(week))week=ws[0];
 $('#wl').textContent='Week '+week;$('#pv').disabled=ws.indexOf(week)<=0;$('#nx').disabled=ws.indexOf(week)>=ws.length-1;
 if(SITE.hero&&SITE.hero.indexOf('__')!==0)$('#hero').innerHTML='<img src="'+SITE.hero+'" alt="">';
 let h='';(D.games||[]).filter(g=>g.week===week).forEach(g=>{const sh=share(g);
-h+='<div class="g" data-k="'+g.week+'-'+g.game+'"><div class="gh"><span>Game '+g.game+'</span><span class="nx">'+esc(nextOpp(g))+'</span><span>'+stat(g)+'</span></div>'+sideRow(g.sides[0],g.status!=='Final'&&sh!==null?sh:null)+sideRow(g.sides[1],g.status!=='Final'&&sh!==null?100-sh:null)+'</div>'});
+h+='<div class="g" data-k="'+g.week+'-'+g.game+'"><div class="gh"><span>Game '+g.game+'</span><span class="nx">'+esc(nextOpp(g))+'</span><span>'+stat(g)+'</span></div>'+sideRow(g.sides[0],g.status!=='Final'&&sh!==null?sh:null,g)+sideRow(g.sides[1],g.status!=='Final'&&sh!==null?100-sh:null,g)+'</div>'});
 if(week===(weeks()[0])&&(D.byes||[]).length){h+='<div class="byes"><div class="t">Byes</div>'+D.byes.map(b=>'<div class="r"><span class="sd">'+esc(b.seed)+'</span><div class="nm"><div class="tn">'+esc(b.team)+'</div><div class="rn">'+esc(b.realName)+'</div></div></div>').join('')+'</div>'}
 $('#list').innerHTML=h||'<div class="empty">Bracket not set yet</div>';
 document.querySelectorAll('.g').forEach(el=>el.onclick=()=>{location.hash=el.dataset.k});
 if(D.updated){const d=new Date(D.updated);$('#upd').textContent='Updated '+d.toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
 route()}
 function pside(p,rt){if(!p)return '<div></div>';const inj=p.inj?'<span class="inj">'+esc(p.inj)+'</span>':'';
-const pts='<span class="pv">'+(p.pre||num(p.pts)===null?'—':f2(p.pts))+'</span>',pj='<span class="pj2">'+(num(p.proj)===null?'':f2(p.proj))+'</span>';
+const done=pdone(p),o=num(p.proj0);
+const pst=done&&o!==null&&o>0&&num(p.pts)!==null?' style="padding:0 4px;border-radius:4px;'+wpStyle(Math.max(0,Math.min(100,50*num(p.pts)/o)))+'"':'';
+const pts='<span class="pv"'+pst+'>'+(p.pre||num(p.pts)===null?'—':f2(p.pts))+'</span>';
+const pv=done&&o!==null?o:num(p.proj),pjs=!done&&!p.pre?upDn(p.proj,p.proj0):'';
+const pj='<span class="pj2" style="'+pjs+'">'+(pv===null?'':f2(pv))+'</span>';
 return '<div class="pl'+(rt?' rt':'')+'"><div class="l1"><span class="pn">'+esc(p.name)+inj+'</span>'+pts+'</div>'+
 '<div class="l2"><span class="pp"><span class="'+esc(p.pos)+'">'+esc(p.pos)+'</span> • '+esc(p.nfl||'')+'</span>'+pj+'</div>'+
 '<div class="pg">'+esc(p.game||'')+'</div><div class="st">'+esc(p.stats||'')+'</div></div>'}
@@ -137,8 +149,8 @@ function route(){const k=location.hash.slice(1);const g=D&&(D.games||[]).find(x=
 document.body.classList.add('m');window.scrollTo(0,0);const a=g.sides[0],b=g.sides[1];const sh=share(g);
 const wl=s=>g.status==='Final'?(s.result==='W'?'WIN':s.result==='L'?'LOSS':''):'';
 let h='<div class="top"><button class="back" onclick="history.back()" aria-label="Back">&#8249;</button><div class="ttl">Week '+g.week+' · Game '+g.game+'</div></div>';
-h+='<div class="mh"><div class="row"><div class="side"><div class="tn">'+esc(a.team)+'</div><div class="rn">'+esc(a.realName)+'</div><div class="pt" style="color:'+col(a)+'">'+f2(a.points)+'</div><div class="pj">'+f2(a.proj)+'</div></div>'+
-'<div class="side rt"><div class="tn">'+esc(b.team)+'</div><div class="rn">'+esc(b.realName)+'</div><div class="pt" style="color:'+col(b)+'">'+f2(b.points)+'</div><div class="pj">'+f2(b.proj)+'</div></div></div>'+
+h+='<div class="mh"><div class="row"><div class="side"><div class="tn">'+esc(a.team)+'</div><div class="rn">'+esc(a.realName)+'</div><div class="pt" style="color:'+col(a)+'">'+f2(a.points)+'</div><div class="pj" style="'+tproj(g,a).st+'">'+f2(tproj(g,a).v)+'</div></div>'+
+'<div class="side rt"><div class="tn">'+esc(b.team)+'</div><div class="rn">'+esc(b.realName)+'</div><div class="pt" style="color:'+col(b)+'">'+f2(b.points)+'</div><div class="pj" style="'+tproj(g,b).st+'">'+f2(tproj(g,b).v)+'</div></div></div>'+
 (g.status==='Final'?'<div class="bl"><span class="wl '+cls(a)+'">'+wl(a)+'</span><div class="bar"><i style="width:'+(a.result==='W'?100:0)+'%"></i></div><span class="wl '+cls(b)+'">'+wl(b)+'</span></div>':
 (sh===null?'':'<div class="bl"><span class="wl">'+pct(sh)+'</span><div class="bar"><i style="width:'+sh.toFixed(1)+'%"></i></div><span class="wl">'+pct(100-sh)+'</span></div>'))+'</div>';
 const L=a.players||[],R=b.players||[];const n=Math.max(L.length,R.length);h+='<div class="ps">';
