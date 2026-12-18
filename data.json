@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-17T22:03:13.859Z",
+ "updated": "2026-12-18T00:03:53.514Z",
  "byes": [
   {
    "seed": 11,
@@ -157,7 +157,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 0,
-     "proj": 117.04,
+     "proj": 117.08,
      "result": "",
      "players": [
       {
@@ -218,7 +218,7 @@
        "stats": "",
        "pts": 0,
        "proj": 12.57,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "B. Bowers",
@@ -425,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 137.89,
+     "proj": 137.85,
      "result": "",
      "players": [
       {
