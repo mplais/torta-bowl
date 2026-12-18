@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T03:51:12.982Z",
+ "updated": "2026-12-18T03:56:33.656Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 7.2,
-     "proj": 126.45,
+     "proj": 126.05,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "LAC",
-       "game": "12:16 - 4th vs Sf",
+       "game": "11:39 - 4th vs Sf",
        "pre": false,
        "stats": "2 Rec, 32 Rec Yds, 1 Fum Lost",
        "pts": 3.2,
-       "proj": 6.03,
+       "proj": 5.79,
        "proj0": 14.57,
        "inj": ""
       },
@@ -139,11 +139,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SF",
-       "game": "12:16 - 4th @ Lac",
+       "game": "11:39 - 4th @ Lac",
        "pre": false,
        "stats": "4 PAT Made",
        "pts": 4,
-       "proj": 5.88,
+       "proj": 5.72,
        "proj0": 9.68,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 11.6,
-     "proj": 137.76,
+     "points": 13.8,
+     "proj": 139.73,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "SF",
-       "game": "12:16 - 4th @ Lac",
+       "game": "11:39 - 4th @ Lac",
        "pre": false,
-       "stats": "3 Rec, 26 Rec Yds, 1 Rec TD",
-       "pts": 11.6,
-       "proj": 14.32,
+       "stats": "4 Rec, 38 Rec Yds, 1 Rec TD",
+       "pts": 13.8,
+       "proj": 16.29,
        "proj0": 13.99,
        "inj": ""
       },
