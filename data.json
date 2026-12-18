@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T04:30:33.794Z",
+ "updated": "2026-12-18T06:03:10.374Z",
  "byes": [
   {
    "seed": 11,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 137.33,
+     "proj": 132.28,
      "result": "",
      "players": [
       {
@@ -436,16 +436,16 @@
        "inj": ""
       },
       {
-       "name": "Bears",
+       "name": "Chiefs",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "CHI",
-       "game": "Sat 5:20 PM @ Buf",
+       "nfl": "KC",
+       "game": "Mon 5:15 PM vs Ne",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.05,
-       "proj0": 5.05,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       }
      ]
