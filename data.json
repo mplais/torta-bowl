@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T02:30:58.183Z",
+ "updated": "2026-12-18T02:35:08.349Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 3,
-     "proj": 130.65,
+     "proj": 126.03,
      "result": "",
      "players": [
       {
@@ -39,7 +39,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.73,
+       "proj": 16.68,
        "inj": ""
       },
       {
@@ -51,7 +51,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.71,
+       "proj": 19.06,
        "inj": ""
       },
       {
@@ -63,7 +63,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.93,
+       "proj": 8.85,
        "inj": ""
       },
       {
@@ -75,7 +75,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.6,
+       "proj": 20.53,
        "inj": ""
       },
       {
@@ -83,11 +83,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "LAC",
-       "game": "2:47 - 2nd vs Sf",
+       "game": "2:00 - 2nd vs Sf",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 14.4,
+       "proj": 7.55,
        "inj": ""
       },
       {
@@ -99,7 +99,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.28,
+       "proj": 16.12,
        "inj": ""
       },
       {
@@ -111,7 +111,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.88,
+       "proj": 6.97,
        "inj": ""
       },
       {
@@ -123,7 +123,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.97,
+       "proj": 17.99,
        "inj": ""
       },
       {
@@ -131,11 +131,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SF",
-       "game": "2:47 - 2nd @ Lac",
+       "game": "2:00 - 2nd @ Lac",
        "pre": false,
        "stats": "3 PAT Made",
        "pts": 3,
-       "proj": 9.79,
+       "proj": 8.02,
        "inj": ""
       },
       {
@@ -295,7 +295,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 137.35,
+     "proj": 137.32,
      "result": "",
      "players": [
       {
@@ -307,7 +307,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.66,
+       "proj": 18.65,
        "inj": ""
       },
       {
@@ -331,7 +331,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.93,
+       "proj": 18.95,
        "inj": ""
       },
       {
@@ -343,7 +343,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.27,
+       "proj": 14.21,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.04,
+       "proj": 12.01,
        "inj": ""
       },
       {
@@ -379,7 +379,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.45,
+       "proj": 10.46,
        "inj": ""
       },
       {
@@ -391,7 +391,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.06,
+       "proj": 14.07,
        "inj": ""
       },
       {
@@ -415,7 +415,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.02,
+       "proj": 5.05,
        "inj": ""
       }
      ]
@@ -437,7 +437,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.63,
+       "proj": 18.51,
        "inj": ""
       },
       {
@@ -449,7 +449,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.11,
+       "proj": 16.13,
        "inj": "Q"
       },
       {
@@ -461,7 +461,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.22,
+       "proj": 15.18,
        "inj": ""
       },
       {
@@ -473,7 +473,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.44,
+       "proj": 19.49,
        "inj": ""
       },
       {
@@ -485,7 +485,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.89,
+       "proj": 10.69,
        "inj": ""
       },
       {
@@ -493,11 +493,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "SF",
-       "game": "2:47 - 2nd @ Lac",
+       "game": "2:00 - 2nd @ Lac",
        "pre": false,
        "stats": "2 Rec, 24 Rec Yds, 1 Rec TD",
        "pts": 10.4,
-       "proj": 14.1,
+       "proj": 17.66,
        "inj": ""
       },
       {
@@ -509,7 +509,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.13,
+       "proj": 13.1,
        "inj": ""
       },
       {
@@ -521,7 +521,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.21,
+       "proj": 13.22,
        "inj": ""
       },
       {
@@ -533,7 +533,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 9.83,
+       "proj": 9.78,
        "inj": ""
       },
       {
@@ -545,7 +545,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.4,
+       "proj": 7.38,
        "inj": ""
       }
      ]
