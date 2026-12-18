@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T01:02:38.718Z",
+ "updated": "2026-12-18T01:20:35.555Z",
  "byes": [
   {
    "seed": 11,
@@ -19,15 +19,15 @@
   {
    "week": 15,
    "game": 1,
-   "status": "Upcoming",
-   "kickoff": "Thu 5:15 PM",
+   "status": "Live",
+   "kickoff": "",
    "sides": [
     {
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 0,
-     "proj": 138.62,
+     "proj": 138.33,
      "result": "",
      "players": [
       {
@@ -83,8 +83,8 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "LAC",
-       "game": "Thu 5:15 PM vs Sf",
-       "pre": true,
+       "game": "14:17 - 1st vs Sf",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 14.4,
@@ -131,8 +131,8 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SF",
-       "game": "Thu 5:15 PM @ Lac",
-       "pre": true,
+       "game": "14:17 - 1st @ Lac",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 9.79,
@@ -287,8 +287,8 @@
   {
    "week": 15,
    "game": 2,
-   "status": "Upcoming",
-   "kickoff": "Thu 5:15 PM",
+   "status": "Live",
+   "kickoff": "",
    "sides": [
     {
      "seed": 8,
@@ -493,8 +493,8 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "SF",
-       "game": "Thu 5:15 PM @ Lac",
-       "pre": true,
+       "game": "14:17 - 1st @ Lac",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 14.1,
