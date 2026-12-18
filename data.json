@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T02:39:36.774Z",
+ "updated": "2026-12-18T02:41:04.435Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 3,
-     "proj": 130.1,
+     "proj": 129.93,
      "result": "",
      "players": [
       {
@@ -87,7 +87,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 7.55,
+       "proj": 7.45,
        "inj": ""
       },
       {
@@ -135,7 +135,7 @@
        "pre": false,
        "stats": "3 PAT Made",
        "pts": 3,
-       "proj": 8.02,
+       "proj": 7.95,
        "inj": ""
       },
       {
@@ -425,7 +425,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 10.4,
-     "proj": 141.14,
+     "proj": 141.03,
      "result": "",
      "players": [
       {
@@ -497,7 +497,7 @@
        "pre": false,
        "stats": "2 Rec, 24 Rec Yds, 1 Rec TD",
        "pts": 10.4,
-       "proj": 17.66,
+       "proj": 17.55,
        "inj": ""
       },
       {
