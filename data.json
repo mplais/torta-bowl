@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-19T21:46:51.963Z",
+ "updated": "2026-12-19T22:04:10.407Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 125.51,
+     "proj": 125.49,
      "result": "",
      "players": [
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.21,
-       "proj0": 18.21,
+       "proj": 18.18,
+       "proj0": 18.18,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.32,
-       "proj0": 8.32,
+       "proj": 8.33,
+       "proj0": 8.33,
        "inj": ""
       }
      ]
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 0,
-     "proj": 118.61,
+     "points": 10,
+     "proj": 119.52,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.29,
-       "proj0": 12.29,
+       "proj": 12.3,
+       "proj0": 12.3,
        "inj": ""
       },
       {
@@ -270,8 +270,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.68,
-       "proj0": 7.68,
+       "proj": 7.65,
+       "proj0": 7.65,
        "inj": ""
       },
       {
@@ -292,11 +292,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "Sat 2:00 PM @ Phi",
-       "pre": true,
+       "game": "15:00 - 1st @ Phi",
+       "pre": false,
        "stats": "",
-       "pts": 0,
-       "proj": 9.07,
+       "pts": 10,
+       "proj": 10,
        "proj0": 9.07,
        "inj": ""
       }
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 139.07,
+     "proj": 138.93,
      "result": "",
      "players": [
       {
@@ -340,8 +340,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.57,
-       "proj0": 19.57,
+       "proj": 19.56,
+       "proj0": 19.56,
        "inj": ""
       },
       {
@@ -353,8 +353,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.71,
-       "proj0": 17.71,
+       "proj": 17.58,
+       "proj0": 17.58,
        "inj": ""
       },
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.92,
-       "proj0": 14.92,
+       "proj": 14.89,
+       "proj0": 14.89,
        "inj": ""
       },
       {
@@ -392,8 +392,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.1,
-       "proj0": 12.1,
+       "proj": 12.13,
+       "proj0": 12.13,
        "inj": ""
       },
       {
@@ -427,8 +427,8 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SEA",
-       "game": "Sat 2:00 PM @ Phi",
-       "pre": true,
+       "game": "15:00 - 1st @ Phi",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 9.91,
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 13.8,
-     "proj": 139.1,
+     "proj": 139.14,
      "result": "",
      "players": [
       {
@@ -476,8 +476,8 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "Sat 2:00 PM @ Phi",
-       "pre": true,
+       "game": "15:00 - 1st @ Phi",
+       "pre": false,
        "stats": "",
        "pts": 0,
        "proj": 16.36,
@@ -519,8 +519,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.65,
-       "proj0": 10.65,
+       "proj": 10.67,
+       "proj0": 10.67,
        "inj": ""
       },
       {
@@ -545,8 +545,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.13,
-       "proj0": 13.13,
+       "proj": 13.15,
+       "proj0": 13.15,
        "inj": ""
       },
       {
