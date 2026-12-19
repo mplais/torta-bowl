@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-19T23:49:56.404Z",
+ "updated": "2026-12-19T23:55:53.763Z",
  "byes": [
   {
    "seed": 11,
@@ -292,7 +292,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "6:35 - 3rd @ Phi",
+       "game": "1:56 - 3rd @ Phi",
        "pre": false,
        "stats": "3 Sack",
        "pts": 4,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 11.6,
-     "proj": 144.11,
+     "proj": 143.41,
      "result": "",
      "players": [
       {
@@ -427,11 +427,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SEA",
-       "game": "6:35 - 3rd @ Phi",
+       "game": "1:56 - 3rd @ Phi",
        "pre": false,
        "stats": "116 Total FG Yds",
        "pts": 11.6,
-       "proj": 15.1,
+       "proj": 14.4,
        "proj0": 9.91,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 20.4,
-     "proj": 134.75,
+     "points": 21.5,
+     "proj": 135.1,
      "result": "",
      "players": [
       {
@@ -476,11 +476,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "6:35 - 3rd @ Phi",
+       "game": "1:56 - 3rd @ Phi",
        "pre": false,
-       "stats": "49 Rush Yds, 1 Rec, 7 Rec Yds",
-       "pts": 6.6,
-       "proj": 11.97,
+       "stats": "60 Rush Yds, 1 Rec, 7 Rec Yds",
+       "pts": 7.7,
+       "proj": 12.32,
        "proj0": 16.36,
        "inj": ""
       },
