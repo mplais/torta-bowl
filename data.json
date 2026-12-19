@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-19T22:14:04.671Z",
+ "updated": "2026-12-19T22:20:00.305Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 125.49,
+     "proj": 127.31,
      "result": "",
      "players": [
       {
@@ -65,8 +65,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.88,
-       "proj0": 8.88,
+       "proj": 10.71,
+       "proj0": 10.71,
        "inj": ""
       },
       {
@@ -104,8 +104,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.82,
-       "proj0": 15.82,
+       "proj": 15.81,
+       "proj0": 15.81,
        "inj": ""
       },
       {
@@ -292,7 +292,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "8:50 - 1st @ Phi",
+       "game": "5:32 - 1st @ Phi",
        "pre": false,
        "stats": "",
        "pts": 7,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 137.91,
+     "proj": 137.26,
      "result": "",
      "players": [
       {
@@ -427,11 +427,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SEA",
-       "game": "8:50 - 1st @ Phi",
+       "game": "5:32 - 1st @ Phi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 8.89,
+       "proj": 8.24,
        "proj0": 9.91,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 13.8,
-     "proj": 137.46,
+     "points": 14.2,
+     "proj": 136.78,
      "result": "",
      "players": [
       {
@@ -476,11 +476,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "8:50 - 1st @ Phi",
+       "game": "5:32 - 1st @ Phi",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 14.68,
+       "stats": "4 Rush Yds",
+       "pts": 0.4,
+       "proj": 14,
        "proj0": 16.36,
        "inj": ""
       },
