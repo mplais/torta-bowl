@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-19T22:09:06.176Z",
+ "updated": "2026-12-19T22:14:04.671Z",
  "byes": [
   {
    "seed": 11,
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 10,
-     "proj": 119.52,
+     "points": 7,
+     "proj": 116.52,
      "result": "",
      "players": [
       {
@@ -292,11 +292,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "SEA",
-       "game": "11:11 - 1st @ Phi",
+       "game": "8:50 - 1st @ Phi",
        "pre": false,
        "stats": "",
-       "pts": 10,
-       "proj": 10,
+       "pts": 7,
+       "proj": 7,
        "proj0": 9.07,
        "inj": ""
       }
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 0,
-     "proj": 138.2,
+     "proj": 137.91,
      "result": "",
      "players": [
       {
@@ -427,11 +427,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SEA",
-       "game": "11:11 - 1st @ Phi",
+       "game": "8:50 - 1st @ Phi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.18,
+       "proj": 8.89,
        "proj0": 9.91,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 13.8,
-     "proj": 137.94,
+     "proj": 137.46,
      "result": "",
      "players": [
       {
@@ -476,11 +476,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "11:11 - 1st @ Phi",
+       "game": "8:50 - 1st @ Phi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 15.16,
+       "proj": 14.68,
        "proj0": 16.36,
        "inj": ""
       },
