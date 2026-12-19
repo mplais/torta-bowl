@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-18T21:40:35.576Z",
+ "updated": "2026-12-19T00:03:19.718Z",
  "byes": [
   {
    "seed": 11,
@@ -246,7 +246,7 @@
        "pts": 0,
        "proj": 15.82,
        "proj0": 15.82,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "G. Wilson",
