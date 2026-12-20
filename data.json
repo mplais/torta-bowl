@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T18:26:50.006Z",
+ "updated": "2026-12-20T18:27:39.458Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 28.2,
-     "proj": 131.5,
+     "proj": 131.22,
      "result": "",
      "players": [
       {
@@ -78,7 +78,7 @@
        "pre": false,
        "stats": "2 Rec, 12 Rec Yds",
        "pts": 3.2,
-       "proj": 21.63,
+       "proj": 21.42,
        "proj0": 20.97,
        "inj": ""
       },
@@ -117,7 +117,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 6.29,
+       "proj": 6.22,
        "proj0": 7.15,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 11.1,
-     "proj": 115.62,
+     "proj": 117.02,
      "result": "",
      "players": [
       {
@@ -192,7 +192,7 @@
        "pre": false,
        "stats": "7 Rush Yds, 2 Rec, 14 Rec Yds",
        "pts": 4.1,
-       "proj": 11.92,
+       "proj": 13.32,
        "proj0": 11.2,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 48,
-     "proj": 160.4,
+     "proj": 159.99,
      "result": "",
      "players": [
       {
@@ -353,7 +353,7 @@
        "pre": false,
        "stats": "15 Rush Yds, 1 Rec, 11 Rec Yds",
        "pts": 3.6,
-       "proj": 18.69,
+       "proj": 18.28,
        "proj0": 17.75,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 42.2,
-     "proj": 128.68,
+     "proj": 128.13,
      "result": "",
      "players": [
       {
@@ -467,7 +467,7 @@
        "pre": false,
        "stats": "10 Pass Yds",
        "pts": 0.4,
-       "proj": 15.41,
+       "proj": 15.36,
        "proj0": 18.15,
        "inj": ""
       },
@@ -493,7 +493,7 @@
        "pre": false,
        "stats": "38 Rush Yds",
        "pts": 3.8,
-       "proj": 18.28,
+       "proj": 18.12,
        "proj0": 16.48,
        "inj": ""
       },
@@ -545,7 +545,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 11.35,
+       "proj": 11.04,
        "proj0": 13.35,
        "inj": ""
       },
@@ -571,7 +571,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 8.19,
+       "proj": 8.16,
        "proj0": 9.9,
        "inj": ""
       },
