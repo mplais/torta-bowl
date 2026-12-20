@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T21:27:31.324Z",
+ "updated": "2026-12-20T21:30:35.352Z",
  "byes": [
   {
    "seed": 11,
@@ -166,7 +166,7 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 32.7,
+     "points": 32.8,
      "proj": 110.66,
      "result": "",
      "players": [
@@ -216,8 +216,8 @@
        "nfl": "PIT",
        "game": "3:22 - OT vs Bal",
        "pre": false,
-       "stats": "5 Rec, 57 Rec Yds",
-       "pts": 10.7,
+       "stats": "5 Rec, 58 Rec Yds",
+       "pts": 10.8,
        "proj": 11.13,
        "proj0": 11.41,
        "inj": ""
@@ -314,7 +314,7 @@
      "seed": 8,
      "team": "Prevent D",
      "realName": "Drew",
-     "points": 60,
+     "points": 60.2,
      "proj": 155.68,
      "result": "",
      "players": [
@@ -338,8 +338,8 @@
        "nfl": "LAR",
        "game": "Sun 1:25 PM vs Dal",
        "pre": true,
-       "stats": "",
-       "pts": 0,
+       "stats": "2 Rush Yds",
+       "pts": 0.2,
        "proj": 19.61,
        "proj0": 19.61,
        "inj": ""
