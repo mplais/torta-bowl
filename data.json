@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T04:17:20.051Z",
+ "updated": "2026-12-20T04:19:02.341Z",
  "byes": [
   {
    "seed": 11,
@@ -362,7 +362,7 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "3:58 - 4th vs Chi",
+       "game": "2:42 - 4th vs Chi",
        "pre": false,
        "stats": "6 Rec, 113 Rec Yds, 2 Rec TD",
        "pts": 29.3,
@@ -554,7 +554,7 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CHI",
-       "game": "3:58 - 4th @ Buf",
+       "game": "2:42 - 4th @ Buf",
        "pre": false,
        "stats": "25 Rush Yds, 1 Rush TD, 4 Rec, 40 Rec Yds",
        "pts": 16.5,
