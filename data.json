@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T01:58:44.793Z",
+ "updated": "2026-12-20T02:03:53.010Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 128.89,
+     "proj": 129.09,
      "result": "",
      "players": [
       {
@@ -65,8 +65,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.21,
-       "proj0": 12.21,
+       "proj": 12.22,
+       "proj0": 12.22,
        "inj": ""
       },
       {
@@ -104,8 +104,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.75,
-       "proj0": 15.75,
+       "proj": 15.78,
+       "proj0": 15.78,
        "inj": ""
       },
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.11,
-       "proj0": 18.11,
+       "proj": 18.25,
+       "proj0": 18.25,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.32,
-       "proj0": 8.32,
+       "proj": 8.34,
+       "proj0": 8.34,
        "inj": ""
       }
      ]
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 7,
-     "proj": 116.51,
+     "proj": 116.53,
      "result": "",
      "players": [
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.15,
-       "proj0": 14.15,
+       "proj": 14.17,
+       "proj0": 14.17,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 29.4,
-     "proj": 155.26,
+     "proj": 154.81,
      "result": "",
      "players": [
       {
@@ -362,11 +362,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "2:02 - 1st vs Chi",
+       "game": "15:00 - 2nd vs Chi",
        "pre": false,
        "stats": "3 Rec, 53 Rec Yds, 1 Rec TD",
        "pts": 14.3,
-       "proj": 25.42,
+       "proj": 24.96,
        "proj0": 14.21,
        "inj": ""
       },
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.78,
-       "proj0": 13.78,
+       "proj": 13.79,
+       "proj0": 13.79,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 26.9,
-     "proj": 133,
+     "proj": 132.57,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CHI",
-       "game": "2:02 - 1st @ Buf",
+       "game": "15:00 - 2nd @ Buf",
        "pre": false,
        "stats": "19 Rush Yds, 2 Rec, 15 Rec Yds",
        "pts": 5.4,
-       "proj": 15.89,
+       "proj": 15.46,
        "proj0": 13.41,
        "inj": ""
       },
