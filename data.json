@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T22:49:36.733Z",
+ "updated": "2026-12-20T22:51:57.866Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 85.8,
-     "proj": 114.71,
+     "proj": 116.32,
      "result": "",
      "players": [
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "ARI",
-       "game": "Halftime vs Nyj",
+       "game": "12:45 - 3rd vs Nyj",
        "pre": false,
        "stats": "39 Rush Yds, 1 Rec, 6 Rec Yds",
        "pts": 5.5,
-       "proj": 11.09,
+       "proj": 11.5,
        "proj0": 12.98,
        "inj": ""
       },
@@ -100,11 +100,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "ARI",
-       "game": "Halftime vs Nyj",
+       "game": "12:45 - 3rd vs Nyj",
        "pre": false,
        "stats": "3 Rec, 52 Rec Yds",
        "pts": 8.2,
-       "proj": 14.49,
+       "proj": 15.69,
        "proj0": 16.19,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 76.74,
-     "proj": 121.43,
+     "proj": 120.89,
      "result": "",
      "players": [
       {
@@ -240,11 +240,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "LV",
-       "game": "1:18 - 2nd vs Den",
+       "game": "0:29 - 2nd vs Den",
        "pre": false,
        "stats": "5 Rec, 80 Rec Yds",
        "pts": 13,
-       "proj": 21.34,
+       "proj": 21.32,
        "proj0": 16.37,
        "inj": ""
       },
@@ -253,11 +253,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "Halftime @ Ari",
+       "game": "12:45 - 3rd @ Ari",
        "pre": false,
        "stats": "2 Rec, 65 Rec Yds",
        "pts": 8.5,
-       "proj": 15.58,
+       "proj": 15.06,
        "proj0": 14.19,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 82.1,
-     "proj": 155.19,
+     "proj": 154.7,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "Halftime @ Ari",
+       "game": "12:45 - 3rd @ Ari",
        "pre": false,
        "stats": "54 Rush Yds, 1 Rec, 9 Rec Yds",
        "pts": 7.3,
-       "proj": 14.14,
+       "proj": 13.65,
        "proj0": 13.72,
        "inj": ""
       },
