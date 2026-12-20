@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T04:39:19.804Z",
+ "updated": "2026-12-20T17:46:46.383Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 129.13,
+     "proj": 131.28,
      "result": "",
      "players": [
       {
@@ -39,8 +39,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.71,
-       "proj0": 16.71,
+       "proj": 16.94,
+       "proj0": 16.94,
        "inj": ""
       },
       {
@@ -52,8 +52,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.17,
-       "proj0": 19.17,
+       "proj": 19.46,
+       "proj0": 19.46,
        "inj": ""
       },
       {
@@ -65,8 +65,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.22,
-       "proj0": 12.22,
+       "proj": 12.84,
+       "proj0": 12.84,
        "inj": ""
       },
       {
@@ -78,8 +78,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.88,
-       "proj0": 20.88,
+       "proj": 20.92,
+       "proj0": 20.92,
        "inj": ""
       },
       {
@@ -91,8 +91,8 @@
        "pre": false,
        "stats": "3 Rec, 33 Rec Yds, 1 Fum Lost",
        "pts": 4.3,
-       "proj": 14.61,
-       "proj0": 14.61,
+       "proj": 14.53,
+       "proj0": 14.53,
        "inj": ""
       },
       {
@@ -104,8 +104,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.78,
-       "proj0": 15.78,
+       "proj": 16.14,
+       "proj0": 16.14,
        "inj": ""
       },
       {
@@ -117,8 +117,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.99,
-       "proj0": 6.99,
+       "proj": 7.13,
+       "proj0": 7.13,
        "inj": ""
       },
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.24,
-       "proj0": 18.24,
+       "proj": 18.65,
+       "proj0": 18.65,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.34,
-       "proj0": 8.34,
+       "proj": 8.4,
+       "proj0": 8.4,
        "inj": ""
       }
      ]
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 7,
-     "proj": 116.56,
+     "proj": 116.83,
      "result": "",
      "players": [
       {
@@ -179,8 +179,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.4,
-       "proj0": 18.4,
+       "proj": 18.33,
+       "proj0": 18.33,
        "inj": ""
       },
       {
@@ -192,8 +192,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.15,
-       "proj0": 11.15,
+       "proj": 11.2,
+       "proj0": 11.2,
        "inj": ""
       },
       {
@@ -218,8 +218,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.4,
-       "proj0": 11.4,
+       "proj": 11.41,
+       "proj0": 11.41,
        "inj": ""
       },
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.3,
-       "proj0": 12.3,
+       "proj": 12.18,
+       "proj0": 12.18,
        "inj": ""
       },
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.86,
-       "proj0": 15.86,
+       "proj": 16.11,
+       "proj0": 16.11,
        "inj": ""
       },
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.17,
-       "proj0": 14.17,
+       "proj": 14.18,
+       "proj0": 14.18,
        "inj": ""
       },
       {
@@ -270,8 +270,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.64,
-       "proj0": 7.64,
+       "proj": 7.85,
+       "proj0": 7.85,
        "inj": ""
       },
       {
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.11,
-       "proj0": 10.11,
+       "proj": 10.04,
+       "proj0": 10.04,
        "inj": ""
       },
       {
@@ -296,8 +296,8 @@
        "pre": false,
        "stats": "4 Sack, 1 Int",
        "pts": 7,
-       "proj": 9.07,
-       "proj0": 9.07,
+       "proj": 9.1,
+       "proj0": 9.1,
        "inj": ""
       }
      ]
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 44.4,
-     "proj": 159.16,
+     "proj": 159.41,
      "result": "",
      "players": [
       {
@@ -327,8 +327,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.77,
-       "proj0": 18.77,
+       "proj": 18.62,
+       "proj0": 18.62,
        "inj": ""
       },
       {
@@ -340,8 +340,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.56,
-       "proj0": 19.56,
+       "proj": 19.61,
+       "proj0": 19.61,
        "inj": ""
       },
       {
@@ -353,8 +353,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.46,
-       "proj0": 17.46,
+       "proj": 17.75,
+       "proj0": 17.75,
        "inj": ""
       },
       {
@@ -366,8 +366,8 @@
        "pre": false,
        "stats": "6 Rec, 113 Rec Yds, 2 Rec TD",
        "pts": 29.3,
-       "proj": 14.21,
-       "proj0": 14.21,
+       "proj": 14.26,
+       "proj0": 14.26,
        "inj": ""
       },
       {
@@ -379,8 +379,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.88,
-       "proj0": 14.88,
+       "proj": 15.17,
+       "proj0": 15.17,
        "inj": ""
       },
       {
@@ -392,8 +392,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.14,
-       "proj0": 12.14,
+       "proj": 12.01,
+       "proj0": 12.01,
        "inj": ""
       },
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.49,
-       "proj0": 10.49,
+       "proj": 10.44,
+       "proj0": 10.44,
        "inj": ""
       },
       {
@@ -418,8 +418,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.79,
-       "proj0": 13.79,
+       "proj": 13.74,
+       "proj0": 13.74,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 38,
-     "proj": 133.31,
+     "proj": 133.24,
      "result": "",
      "players": [
       {
@@ -467,8 +467,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.42,
-       "proj0": 18.42,
+       "proj": 18.17,
+       "proj0": 18.17,
        "inj": ""
       },
       {
@@ -480,8 +480,8 @@
        "pre": false,
        "stats": "60 Rush Yds, 1 Rec, 7 Rec Yds",
        "pts": 7.7,
-       "proj": 16.36,
-       "proj0": 16.36,
+       "proj": 16.35,
+       "proj0": 16.35,
        "inj": "Q"
       },
       {
@@ -493,8 +493,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.32,
-       "proj0": 16.32,
+       "proj": 16.42,
+       "proj0": 16.42,
        "inj": ""
       },
       {
@@ -506,8 +506,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.82,
-       "proj0": 19.82,
+       "proj": 19.88,
+       "proj0": 19.88,
        "inj": ""
       },
       {
@@ -519,8 +519,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.65,
-       "proj0": 10.65,
+       "proj": 10.56,
+       "proj0": 10.56,
        "inj": ""
       },
       {
@@ -532,8 +532,8 @@
        "pre": false,
        "stats": "4 Rec, 38 Rec Yds, 1 Rec TD",
        "pts": 13.8,
-       "proj": 13.95,
-       "proj0": 13.95,
+       "proj": 13.94,
+       "proj0": 13.94,
        "inj": ""
       },
       {
@@ -545,8 +545,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.14,
-       "proj0": 13.14,
+       "proj": 13.35,
+       "proj0": 13.35,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.06,
-       "proj0": 7.06,
+       "proj": 6.96,
+       "proj0": 6.96,
        "inj": ""
       }
      ]
