@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T22:01:45.902Z",
+ "updated": "2026-12-20T22:03:13.033Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 75.1,
-     "proj": 111.5,
+     "proj": 111.01,
      "result": "",
      "players": [
       {
@@ -65,7 +65,7 @@
        "pre": false,
        "stats": "30 Rush Yds",
        "pts": 3,
-       "proj": 11.66,
+       "proj": 11.44,
        "proj0": 12.98,
        "inj": ""
       },
@@ -104,7 +104,7 @@
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 10.8,
+       "proj": 10.53,
        "proj0": 16.19,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 44.38,
-     "proj": 104.08,
+     "points": 54.38,
+     "proj": 113.26,
      "result": "",
      "players": [
       {
@@ -179,7 +179,7 @@
        "pre": false,
        "stats": "42 Pass Yds",
        "pts": 1.68,
-       "proj": 15.05,
+       "proj": 14.87,
        "proj0": 18.35,
        "inj": ""
       },
@@ -231,7 +231,7 @@
        "pre": false,
        "stats": "3 Rec, 30 Rec Yds",
        "pts": 6,
-       "proj": 14.84,
+       "proj": 14.72,
        "proj0": 12.13,
        "inj": ""
       },
@@ -242,9 +242,9 @@
        "nfl": "LV",
        "game": "14:56 - 2nd vs Den",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 12.26,
+       "stats": "1 Rec, 5 Rec Yds",
+       "pts": 1.5,
+       "proj": 13.55,
        "proj0": 16.37,
        "inj": ""
       },
@@ -255,9 +255,9 @@
        "nfl": "NYJ",
        "game": "10:01 - 2nd @ Ari",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 9.46,
+       "stats": "2 Rec, 65 Rec Yds",
+       "pts": 8.5,
+       "proj": 17.73,
        "proj0": 14.19,
        "inj": ""
       },
@@ -270,7 +270,7 @@
        "pre": false,
        "stats": "1 Rec, 10 Rec Yds",
        "pts": 2,
-       "proj": 7.73,
+       "proj": 7.65,
        "proj0": 7.86,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 69.6,
-     "proj": 152.96,
+     "proj": 152.39,
      "result": "",
      "players": [
       {
@@ -340,7 +340,7 @@
        "pre": false,
        "stats": "54 Rush Yds, 1 Rec, 2 Rec Yds",
        "pts": 6.6,
-       "proj": 20.91,
+       "proj": 20.72,
        "proj0": 19.65,
        "inj": ""
       },
@@ -379,7 +379,7 @@
        "pre": false,
        "stats": "1 Rec, 20 Rec Yds",
        "pts": 3,
-       "proj": 14.09,
+       "proj": 13.94,
        "proj0": 15.22,
        "inj": ""
       },
@@ -418,7 +418,7 @@
        "pre": false,
        "stats": "41 Rush Yds",
        "pts": 4.1,
-       "proj": 13.25,
+       "proj": 13.02,
        "proj0": 13.72,
        "inj": ""
       },
