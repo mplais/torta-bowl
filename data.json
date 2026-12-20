@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T22:26:53.385Z",
+ "updated": "2026-12-20T22:32:10.867Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 83.1,
-     "proj": 114.87,
+     "proj": 114.73,
      "result": "",
      "players": [
       {
@@ -39,8 +39,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.94,
-       "proj0": 16.94,
+       "proj": 17.03,
+       "proj0": 17.03,
        "inj": ""
       },
       {
@@ -61,11 +61,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "ARI",
-       "game": "0:34 - 2nd vs Nyj",
+       "game": "0:09 - 2nd vs Nyj",
        "pre": false,
        "stats": "30 Rush Yds, 1 Rec, 6 Rec Yds",
        "pts": 4.6,
-       "proj": 11.2,
+       "proj": 11.1,
        "proj0": 12.98,
        "inj": ""
       },
@@ -100,11 +100,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "ARI",
-       "game": "0:34 - 2nd vs Nyj",
+       "game": "0:09 - 2nd vs Nyj",
        "pre": false,
        "stats": "2 Rec, 44 Rec Yds",
        "pts": 6.4,
-       "proj": 14.63,
+       "proj": 14.5,
        "proj0": 16.19,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 70.24,
-     "proj": 118.92,
+     "points": 73.14,
+     "proj": 121.65,
      "result": "",
      "players": [
       {
@@ -175,11 +175,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "LAR",
-       "game": "4:00 - 2nd vs Dal",
+       "game": "2:00 - 2nd vs Dal",
        "pre": false,
        "stats": "81 Pass Yds",
        "pts": 3.24,
-       "proj": 13.62,
+       "proj": 12.99,
        "proj0": 18.35,
        "inj": ""
       },
@@ -227,11 +227,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "LAR",
-       "game": "4:00 - 2nd vs Dal",
+       "game": "2:00 - 2nd vs Dal",
        "pre": false,
        "stats": "5 Rec, 42 Rec Yds",
        "pts": 9.2,
-       "proj": 16.06,
+       "proj": 15.65,
        "proj0": 12.13,
        "inj": ""
       },
@@ -240,11 +240,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "LV",
-       "game": "5:43 - 2nd vs Den",
+       "game": "4:42 - 2nd vs Den",
        "pre": false,
        "stats": "4 Rec, 70 Rec Yds",
        "pts": 11,
-       "proj": 20.74,
+       "proj": 20.24,
        "proj0": 16.37,
        "inj": ""
       },
@@ -253,11 +253,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "0:34 - 2nd @ Ari",
+       "game": "0:09 - 2nd @ Ari",
        "pre": false,
        "stats": "2 Rec, 65 Rec Yds",
        "pts": 8.5,
-       "proj": 15.72,
+       "proj": 15.6,
        "proj0": 14.19,
        "inj": ""
       },
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "DAL",
-       "game": "4:00 - 2nd @ Lar",
+       "game": "2:00 - 2nd @ Lar",
        "pre": false,
-       "stats": "2 Rec, 16 Rec Yds",
-       "pts": 3.6,
-       "proj": 8.04,
+       "stats": "4 Rec, 25 Rec Yds",
+       "pts": 6.5,
+       "proj": 12.38,
        "proj0": 7.86,
        "inj": ""
       },
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.04,
-       "proj0": 10.04,
+       "proj": 10.09,
+       "proj0": 10.09,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 82.1,
-     "proj": 157.61,
+     "proj": 156.32,
      "result": "",
      "players": [
       {
@@ -336,11 +336,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LAR",
-       "game": "4:00 - 2nd vs Dal",
+       "game": "2:00 - 2nd vs Dal",
        "pre": false,
        "stats": "55 Rush Yds, 1 Rush TD, 2 Rec, 5 Rec Yds",
        "pts": 14,
-       "proj": 25.11,
+       "proj": 24.44,
        "proj0": 19.65,
        "inj": ""
       },
@@ -375,11 +375,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DAL",
-       "game": "4:00 - 2nd @ Lar",
+       "game": "2:00 - 2nd @ Lar",
        "pre": false,
        "stats": "2 Rec, 29 Rec Yds",
        "pts": 4.9,
-       "proj": 13.51,
+       "proj": 12.99,
        "proj0": 15.22,
        "inj": ""
       },
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.45,
-       "proj0": 10.45,
+       "proj": 10.46,
+       "proj0": 10.46,
        "inj": ""
       },
       {
@@ -414,11 +414,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "0:34 - 2nd @ Ari",
+       "game": "0:09 - 2nd @ Ari",
        "pre": false,
        "stats": "54 Rush Yds, 1 Rec, 9 Rec Yds",
        "pts": 7.3,
-       "proj": 14.28,
+       "proj": 14.17,
        "proj0": 13.72,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 79.3,
-     "proj": 116.73,
+     "proj": 116.81,
      "result": "",
      "players": [
       {
@@ -506,8 +506,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.88,
-       "proj0": 19.88,
+       "proj": 19.94,
+       "proj0": 19.94,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.96,
-       "proj0": 6.96,
+       "proj": 6.98,
+       "proj0": 6.98,
        "inj": ""
       }
      ]
