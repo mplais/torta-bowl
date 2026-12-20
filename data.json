@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T23:06:59.516Z",
+ "updated": "2026-12-20T23:10:09.400Z",
  "byes": [
   {
    "seed": 11,
@@ -314,7 +314,7 @@
      "seed": 8,
      "team": "Prevent D",
      "realName": "Drew",
-     "points": 84.3,
+     "points": 83.8,
      "proj": 152.62,
      "result": "",
      "players": [
@@ -416,8 +416,8 @@
        "nfl": "NYJ",
        "game": "8:46 - 3rd @ Ari",
        "pre": false,
-       "stats": "45 Rush Yds, 1 Rec, 9 Rec Yds",
-       "pts": 6.4,
+       "stats": "40 Rush Yds, 1 Rec, 9 Rec Yds",
+       "pts": 5.9,
        "proj": 11.65,
        "proj0": 13.72,
        "inj": ""
