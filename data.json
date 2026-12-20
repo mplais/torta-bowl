@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T00:59:09.152Z",
+ "updated": "2026-12-20T01:04:09.538Z",
  "byes": [
   {
    "seed": 11,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 15.1,
-     "proj": 144.11,
+     "proj": 144.14,
      "result": "",
      "players": [
       {
@@ -327,8 +327,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.75,
-       "proj0": 18.75,
+       "proj": 18.77,
+       "proj0": 18.77,
        "inj": ""
       },
       {
@@ -392,8 +392,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.13,
-       "proj0": 12.13,
+       "proj": 12.14,
+       "proj0": 12.14,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 21.5,
-     "proj": 130.63,
+     "proj": 130.59,
      "result": "",
      "players": [
       {
@@ -519,8 +519,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.67,
-       "proj0": 10.67,
+       "proj": 10.64,
+       "proj0": 10.64,
        "inj": ""
       },
       {
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.4,
-       "proj0": 7.4,
+       "proj": 7.39,
+       "proj0": 7.39,
        "inj": ""
       }
      ]
