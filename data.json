@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T22:47:01.594Z",
+ "updated": "2026-12-20T22:48:16.464Z",
  "byes": [
   {
    "seed": 11,
@@ -26,7 +26,7 @@
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
-     "points": 83.1,
+     "points": 85.2,
      "proj": 114.71,
      "result": "",
      "players": [
@@ -63,8 +63,8 @@
        "nfl": "ARI",
        "game": "Halftime vs Nyj",
        "pre": false,
-       "stats": "30 Rush Yds, 1 Rec, 6 Rec Yds",
-       "pts": 4.6,
+       "stats": "33 Rush Yds, 1 Rec, 6 Rec Yds",
+       "pts": 4.9,
        "proj": 11.09,
        "proj0": 12.98,
        "inj": ""
@@ -102,8 +102,8 @@
        "nfl": "ARI",
        "game": "Halftime vs Nyj",
        "pre": false,
-       "stats": "2 Rec, 44 Rec Yds",
-       "pts": 6.4,
+       "stats": "3 Rec, 52 Rec Yds",
+       "pts": 8.2,
        "proj": 14.49,
        "proj0": 16.19,
        "inj": ""
