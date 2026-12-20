@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T03:29:05.315Z",
+ "updated": "2026-12-20T03:34:28.722Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 129.09,
+     "proj": 129.14,
      "result": "",
      "players": [
       {
@@ -39,8 +39,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.66,
-       "proj0": 16.66,
+       "proj": 16.71,
+       "proj0": 16.71,
        "inj": ""
       },
       {
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 7,
-     "proj": 116.54,
+     "proj": 116.56,
      "result": "",
      "players": [
       {
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.09,
-       "proj0": 10.09,
+       "proj": 10.11,
+       "proj0": 10.11,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 44.4,
-     "proj": 162.99,
+     "proj": 162.88,
      "result": "",
      "players": [
       {
@@ -362,11 +362,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "1:13 - 3rd vs Chi",
+       "game": "1:07 - 3rd vs Chi",
        "pre": false,
        "stats": "6 Rec, 113 Rec Yds, 2 Rec TD",
        "pts": 29.3,
-       "proj": 33.14,
+       "proj": 33.02,
        "proj0": 14.21,
        "inj": ""
       },
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.48,
-       "proj0": 10.48,
+       "proj": 10.49,
+       "proj0": 10.49,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 29.8,
-     "proj": 129.04,
+     "proj": 128.62,
      "result": "",
      "players": [
       {
@@ -506,8 +506,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.79,
-       "proj0": 19.79,
+       "proj": 19.82,
+       "proj0": 19.82,
        "inj": ""
       },
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CHI",
-       "game": "1:13 - 3rd @ Buf",
+       "game": "1:07 - 3rd @ Buf",
        "pre": false,
        "stats": "23 Rush Yds, 3 Rec, 30 Rec Yds",
        "pts": 8.3,
-       "proj": 11.93,
+       "proj": 11.81,
        "proj0": 13.41,
        "inj": ""
       },
@@ -584,8 +584,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.39,
-       "proj0": 7.39,
+       "proj": 7.06,
+       "proj0": 7.06,
        "inj": ""
       }
      ]
