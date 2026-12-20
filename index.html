@@ -66,7 +66,7 @@ body.m #list{display:none}body.m #mv{display:block}body.m header{display:none}
 .p{display:grid;grid-template-columns:1fr 44px 1fr;column-gap:6px;align-items:start;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .ch.sm{font-size:11px}
 .ch{align-self:center;justify-self:center;width:42px;height:38px;border-radius:10px;background:#1d222c;display:flex;align-items:center;justify-content:center;font-family:BC,sans-serif;font-weight:700;font-size:15px}
-.pl{min-width:0}.pl.rt{text-align:right}
+.pl{min-width:0}.pl.rt{text-align:right}.pl.lv{background:#133020;border-radius:6px;padding:4px 6px}
 .l1,.l2{display:flex;justify-content:space-between;align-items:baseline;gap:6px}.pl.rt .l1,.pl.rt .l2{flex-direction:row-reverse}
 .pn{font-family:BC,sans-serif;font-weight:700;font-size:16px;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pp{font-size:12px;color:var(--mu);white-space:nowrap}
@@ -110,10 +110,10 @@ if(sd<0.01)return pa>pb?100:pa<pb?0:50;return 100*phi((pa-pb)/sd)}
 function wpStyle(x){const t=Math.min(Math.abs(x-50)/50,1);const c=x>=50?'107,214,107':'255,92,97';
 return 'background:rgba('+c+','+(0.08+0.62*t).toFixed(2)+');color:'+(t>0.55?'#0f1218':'var(--tx)')}
 function pct(x){return Math.round(x)+'%'}
-// Projection colors (Yahoo style). While a game is on, the live projection is
-// green above the original projection and red below. Once it's over, the
-// original projection shows uncolored and the points get the win % shading:
-// 50% at the original projection, greener toward double it, redder toward 0.
+// Projection colors (Yahoo style). While a game is on, the player's half of
+// the row gets a dark green background and the live projection is green
+// above the original projection and red below. Once it's over, the original
+// projection and the points both show uncolored.
 function pdone(p){return /^Final/.test(p.game||'')}
 function upDn(v,o){v=num(v);o=num(o);if(v===null||o===null)return '';return v>o+0.004?'color:var(--win)':v<o-0.004?'color:var(--loss)':''}
 function sum0(s){const P=s.players||[];if(!P.length)return null;let t=0;for(const p of P){const x=num(p.proj0);if(x===null)return null;t+=x}return t}
@@ -136,12 +136,11 @@ document.querySelectorAll('.g').forEach(el=>el.onclick=()=>{location.hash=el.dat
 if(D.updated){const d=new Date(D.updated);$('#upd').textContent='Updated '+d.toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
 route()}
 function pside(p,rt){if(!p)return '<div></div>';const inj=p.inj?'<span class="inj">'+esc(p.inj)+'</span>':'';
-const done=pdone(p),o=num(p.proj0);
-const pst=done&&o!==null&&o>0&&num(p.pts)!==null?' style="padding:0 4px;border-radius:4px;'+wpStyle(Math.max(0,Math.min(100,50*num(p.pts)/o)))+'"':'';
-const pts='<span class="pv"'+pst+'>'+(p.pre||num(p.pts)===null?'—':f2(p.pts))+'</span>';
+const done=pdone(p),o=num(p.proj0),lv=!done&&!p.pre;
+const pts='<span class="pv">'+(p.pre||num(p.pts)===null?'—':f2(p.pts))+'</span>';
 const pv=done&&o!==null?o:num(p.proj),pjs=!done&&!p.pre?upDn(p.proj,p.proj0):'';
 const pj='<span class="pj2" style="'+pjs+'">'+(pv===null?'':f2(pv))+'</span>';
-return '<div class="pl'+(rt?' rt':'')+'"><div class="l1"><span class="pn">'+esc(p.name)+inj+'</span>'+pts+'</div>'+
+return '<div class="pl'+(rt?' rt':'')+(lv?' lv':'')+'"><div class="l1"><span class="pn">'+esc(p.name)+inj+'</span>'+pts+'</div>'+
 '<div class="l2"><span class="pp"><span class="'+esc(p.pos)+'">'+esc(p.pos)+'</span> • '+esc(p.nfl||'')+'</span>'+pj+'</div>'+
 '<div class="pg">'+esc(p.game||'')+'</div><div class="st">'+esc(p.stats||'')+'</div></div>'}
 function col(s){return s.result==='L'?'var(--loss)':s.result==='W'?'var(--win)':'var(--tx)'}
