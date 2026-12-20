@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T18:56:41.311Z",
+ "updated": "2026-12-20T18:58:22.038Z",
  "byes": [
   {
    "seed": 11,
@@ -166,7 +166,7 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 16.9,
+     "points": 17.2,
      "proj": 116.91,
      "result": "",
      "players": [
@@ -203,8 +203,8 @@
        "nfl": "PIT",
        "game": "12:29 - 2nd vs Bal",
        "pre": false,
-       "stats": "2 Rush Yds",
-       "pts": 0.2,
+       "stats": "5 Rush Yds",
+       "pts": 0.5,
        "proj": 6.24,
        "proj0": 8.53,
        "inj": ""
