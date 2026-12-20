@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T01:27:52.348Z",
+ "updated": "2026-12-20T01:28:59.981Z",
  "byes": [
   {
    "seed": 11,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 15.1,
-     "proj": 143.78,
+     "proj": 143.22,
      "result": "",
      "players": [
       {
@@ -362,11 +362,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "14:15 - 1st vs Chi",
+       "game": "11:20 - 1st vs Chi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 13.94,
+       "proj": 13.38,
        "proj0": 14.25,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 25.4,
-     "proj": 132.36,
+     "proj": 133.63,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CHI",
-       "game": "14:15 - 1st @ Buf",
+       "game": "11:20 - 1st @ Buf",
        "pre": false,
        "stats": "4 Rush Yds, 2 Rec, 15 Rec Yds",
        "pts": 3.9,
-       "proj": 15.25,
+       "proj": 16.52,
        "proj0": 13.45,
        "inj": ""
       },
