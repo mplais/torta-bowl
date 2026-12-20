@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T21:11:45.346Z",
+ "updated": "2026-12-20T21:16:45.403Z",
  "byes": [
   {
    "seed": 11,
@@ -26,8 +26,8 @@
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
-     "points": 72.8,
-     "proj": 118.05,
+     "points": 74.4,
+     "proj": 118.4,
      "result": "",
      "players": [
       {
@@ -61,12 +61,12 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "ARI",
-       "game": "13:30 - 1st vs Nyj",
+       "game": "11:29 - 1st vs Nyj",
        "pre": false,
-       "stats": "7 Rush Yds",
-       "pts": 0.7,
-       "proj": 13.29,
-       "proj0": 12.97,
+       "stats": "23 Rush Yds",
+       "pts": 2.3,
+       "proj": 14.34,
+       "proj0": 12.98,
        "inj": ""
       },
       {
@@ -100,11 +100,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "ARI",
-       "game": "13:30 - 1st vs Nyj",
+       "game": "11:29 - 1st vs Nyj",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 15.72,
+       "proj": 15.02,
        "proj0": 16.19,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 28.8,
-     "proj": 110.66,
+     "proj": 109.15,
      "result": "",
      "players": [
       {
@@ -201,11 +201,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "PIT",
-       "game": "10:00 - OT vs Bal",
+       "game": "8:01 - OT vs Bal",
        "pre": false,
        "stats": "38 Rush Yds, 3 Rec, 20 Rec Yds, 1 Fum Lost",
        "pts": 6.8,
-       "proj": 8.22,
+       "proj": 7.84,
        "proj0": 8.53,
        "inj": ""
       },
@@ -214,11 +214,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "PIT",
-       "game": "10:00 - OT vs Bal",
+       "game": "8:01 - OT vs Bal",
        "pre": false,
        "stats": "3 Rec, 38 Rec Yds",
        "pts": 6.8,
-       "proj": 8.7,
+       "proj": 8.19,
        "proj0": 11.41,
        "inj": ""
       },
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.38,
-       "proj0": 16.38,
+       "proj": 16.37,
+       "proj0": 16.37,
        "inj": ""
       },
       {
@@ -253,12 +253,12 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "13:30 - 1st @ Ari",
+       "game": "11:29 - 1st @ Ari",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 13.78,
-       "proj0": 14.2,
+       "proj": 13.17,
+       "proj0": 14.19,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 56.3,
-     "proj": 153.24,
+     "proj": 152.66,
      "result": "",
      "players": [
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.44,
-       "proj0": 10.44,
+       "proj": 10.45,
+       "proj0": 10.45,
        "inj": ""
       },
       {
@@ -414,11 +414,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "NYJ",
-       "game": "13:30 - 1st @ Ari",
+       "game": "11:29 - 1st @ Ari",
        "pre": false,
        "stats": "4 Rush Yds",
        "pts": 0.4,
-       "proj": 13.72,
+       "proj": 13.13,
        "proj0": 13.72,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 79.34,
-     "proj": 117.69,
+     "points": 80.3,
+     "proj": 117.89,
      "result": "",
      "players": [
       {
@@ -463,11 +463,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "HOU",
-       "game": "2:00 - 4th vs Jax",
+       "game": "0:18 - 4th vs Jax",
        "pre": false,
-       "stats": "211 Pass Yds, 1 Pass TD, 1 Int, 15 Rush Yds, 1 Fum Lost",
-       "pts": 10.94,
-       "proj": 11.52,
+       "stats": "235 Pass Yds, 1 Pass TD, 1 Int, 15 Rush Yds, 1 Fum Lost",
+       "pts": 11.9,
+       "proj": 11.99,
        "proj0": 18.15,
        "inj": ""
       },
@@ -567,11 +567,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "HOU",
-       "game": "2:00 - 4th vs Jax",
+       "game": "0:18 - 4th vs Jax",
        "pre": false,
        "stats": "1 PAT Made, 59 Total FG Yds",
        "pts": 6.9,
-       "proj": 7.22,
+       "proj": 6.95,
        "proj0": 9.9,
        "inj": ""
       },
