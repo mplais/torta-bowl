@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-20T04:28:54.546Z",
+ "updated": "2026-12-20T04:34:18.256Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10.8,
-     "proj": 129.14,
+     "proj": 129.13,
      "result": "",
      "players": [
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.25,
-       "proj0": 18.25,
+       "proj": 18.24,
+       "proj0": 18.24,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 44.4,
-     "proj": 159.45,
+     "proj": 159.2,
      "result": "",
      "players": [
       {
@@ -362,11 +362,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "BUF",
-       "game": "1:14 - 4th vs Chi",
+       "game": "0:14 - 4th vs Chi",
        "pre": false,
        "stats": "6 Rec, 113 Rec Yds, 2 Rec TD",
        "pts": 29.3,
-       "proj": 29.59,
+       "proj": 29.34,
        "proj0": 14.21,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 38,
-     "proj": 133.59,
+     "proj": 133.34,
      "result": "",
      "players": [
       {
@@ -554,11 +554,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CHI",
-       "game": "1:14 - 4th @ Buf",
+       "game": "0:14 - 4th @ Buf",
        "pre": false,
        "stats": "25 Rush Yds, 1 Rush TD, 4 Rec, 40 Rec Yds",
        "pts": 16.5,
-       "proj": 16.78,
+       "proj": 16.53,
        "proj0": 13.41,
        "inj": ""
       },
