@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T02:21:28.615Z",
+ "updated": "2026-12-21T02:26:41.178Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 95.84,
-     "proj": 106.47,
+     "proj": 105.99,
      "result": "",
      "players": [
       {
@@ -35,11 +35,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "8:06 - 2nd @ Min",
+       "game": "5:48 - 2nd @ Min",
        "pre": false,
        "stats": "106 Pass Yds",
        "pts": 4.24,
-       "proj": 14.87,
+       "proj": 14.39,
        "proj0": 17.04,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 113.5,
-     "proj": 119.82,
+     "proj": 119.53,
      "result": "",
      "players": [
       {
@@ -279,11 +279,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "MIN",
-       "game": "8:06 - 2nd vs Det",
+       "game": "5:48 - 2nd vs Det",
        "pre": false,
        "stats": "1 PAT Made",
        "pts": 1,
-       "proj": 7.32,
+       "proj": 7.03,
        "proj0": 10.13,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 100.8,
-     "proj": 145.7,
+     "proj": 145.4,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIN",
-       "game": "8:06 - 2nd vs Det",
+       "game": "5:48 - 2nd vs Det",
        "pre": false,
        "stats": "16 Rush Yds",
        "pts": 1.6,
-       "proj": 8.14,
+       "proj": 7.84,
        "proj0": 10.49,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 87.4,
-     "proj": 110.46,
+     "proj": 109.88,
      "result": "",
      "players": [
       {
@@ -502,11 +502,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "8:06 - 2nd vs Det",
+       "game": "5:48 - 2nd vs Det",
        "pre": false,
        "stats": "3 Rec, 11 Rec Yds",
        "pts": 4.1,
-       "proj": 16.57,
+       "proj": 15.99,
        "proj0": 19.98,
        "inj": ""
       },
@@ -580,7 +580,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "8:06 - 2nd vs Det",
+       "game": "5:48 - 2nd vs Det",
        "pre": false,
        "stats": "",
        "pts": 4,
