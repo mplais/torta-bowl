@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T00:26:25.861Z",
+ "updated": "2026-12-21T00:31:32.303Z",
  "byes": [
   {
    "seed": 11,
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 112.5,
-     "proj": 122.69,
+     "proj": 122.59,
      "result": "",
      "players": [
       {
@@ -240,11 +240,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "LV",
-       "game": "0:29 - 4th vs Den",
+       "game": "Final (L) 30-31 vs Den",
        "pre": false,
        "stats": "9 Rec, 110 Rec Yds",
        "pts": 20,
-       "proj": 20.1,
+       "proj": 16.37,
        "proj0": 16.37,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 99.2,
-     "proj": 148.02,
+     "proj": 148.03,
      "result": "",
      "players": [
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.46,
-       "proj0": 10.46,
+       "proj": 10.47,
+       "proj0": 10.47,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 79.3,
-     "proj": 116.81,
+     "proj": 116.82,
      "result": "",
      "players": [
       {
@@ -506,8 +506,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.94,
-       "proj0": 19.94,
+       "proj": 19.95,
+       "proj0": 19.95,
        "inj": ""
       },
       {
