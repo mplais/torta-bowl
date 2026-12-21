@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T01:26:19.327Z",
+ "updated": "2026-12-21T01:31:11.380Z",
  "byes": [
   {
    "seed": 11,
@@ -26,8 +26,8 @@
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
-     "points": 92.28,
-     "proj": 108.89,
+     "points": 93,
+     "proj": 108.22,
      "result": "",
      "players": [
       {
@@ -35,12 +35,12 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "14:16 - 1st @ Min",
+       "game": "9:18 - 1st @ Min",
        "pre": false,
-       "stats": "17 Pass Yds",
-       "pts": 0.68,
-       "proj": 17.29,
-       "proj0": 17,
+       "stats": "35 Pass Yds",
+       "pts": 1.4,
+       "proj": 16.62,
+       "proj0": 17.04,
        "inj": ""
       },
       {
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 112.5,
-     "proj": 122.38,
+     "proj": 121.55,
      "result": "",
      "players": [
       {
@@ -279,12 +279,12 @@
        "pos": "K",
        "slot": "K",
        "nfl": "MIN",
-       "game": "14:16 - 1st vs Det",
+       "game": "9:18 - 1st vs Det",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 9.88,
-       "proj0": 10.11,
+       "proj": 9.05,
+       "proj0": 10.13,
        "inj": ""
       },
       {
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 99.2,
-     "proj": 147.81,
+     "proj": 146.92,
      "result": "",
      "players": [
       {
@@ -401,12 +401,12 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIN",
-       "game": "14:16 - 1st vs Det",
+       "game": "9:18 - 1st vs Det",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 10.25,
-       "proj0": 10.48,
+       "proj": 9.36,
+       "proj0": 10.49,
        "inj": ""
       },
       {
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 89.3,
-     "proj": 119.39,
+     "proj": 117.73,
      "result": "",
      "players": [
       {
@@ -502,12 +502,12 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "14:16 - 1st vs Det",
+       "game": "9:18 - 1st vs Det",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 19.5,
-       "proj0": 19.95,
+       "proj": 17.84,
+       "proj0": 19.98,
        "inj": ""
       },
       {
@@ -580,12 +580,12 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "14:16 - 1st vs Det",
+       "game": "9:18 - 1st vs Det",
        "pre": false,
        "stats": "",
        "pts": 10,
        "proj": 10,
-       "proj0": 6.99,
+       "proj0": 7,
        "inj": ""
       }
      ]
