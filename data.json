@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T04:16:17.514Z",
+ "updated": "2026-12-21T04:21:35.801Z",
  "byes": [
   {
    "seed": 11,
@@ -19,27 +19,27 @@
   {
    "week": 15,
    "game": 1,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
-     "points": 98.28,
-     "proj": 98.44,
-     "result": "",
+     "points": 98.18,
+     "proj": 98.18,
+     "result": "L",
      "players": [
       {
        "name": "J. Goff",
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "0:39 - 4th @ Min",
+       "game": "Final (W) 27-24 @ Min",
        "pre": false,
-       "stats": "167 Pass Yds",
-       "pts": 6.68,
-       "proj": 6.84,
+       "stats": "167 Pass Yds, -1 Rush Yds",
+       "pts": 6.58,
+       "proj": 17.04,
        "proj0": 17.04,
        "inj": ""
       },
@@ -167,8 +167,8 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 120.4,
-     "proj": 120.49,
-     "result": "",
+     "proj": 120.4,
+     "result": "W",
      "players": [
       {
        "name": "M. Stafford",
@@ -279,11 +279,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "MIN",
-       "game": "0:39 - 4th vs Det",
+       "game": "Final (L) 24-27 vs Det",
        "pre": false,
        "stats": "3 PAT Made, 49 Total FG Yds",
        "pts": 7.9,
-       "proj": 7.99,
+       "proj": 10.13,
        "proj0": 10.13,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 108.5,
-     "proj": 148.25,
+     "proj": 148.15,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIN",
-       "game": "0:39 - 4th vs Det",
+       "game": "Final (L) 24-27 vs Det",
        "pre": false,
        "stats": "32 Rush Yds, 4 Rec, 21 Rec Yds",
        "pts": 9.3,
-       "proj": 9.4,
+       "proj": 10.49,
        "proj0": 10.49,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 99.7,
-     "proj": 110.46,
+     "proj": 110.28,
      "result": "",
      "players": [
       {
@@ -502,11 +502,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "0:39 - 4th vs Det",
+       "game": "Final (L) 24-27 vs Det",
        "pre": false,
        "stats": "8 Rec, 54 Rec Yds, 1 Rec TD",
        "pts": 19.4,
-       "proj": 19.58,
+       "proj": 19.98,
        "proj0": 19.98,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "0:39 - 4th vs Det",
+       "game": "Final (L) 24-27 vs Det",
        "pre": false,
        "stats": "1 Sack",
        "pts": 1,
-       "proj": 1,
+       "proj": 7,
        "proj0": 7,
        "inj": ""
       }
@@ -599,9 +599,9 @@
    "kickoff": "",
    "sides": [
     {
-     "seed": null,
-     "team": "Loser of 7/10",
-     "realName": "",
+     "seed": 7,
+     "team": "Pass Me The Puka",
+     "realName": "Jaber",
      "points": null,
      "proj": null,
      "result": "",
