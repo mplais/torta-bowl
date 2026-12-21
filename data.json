@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T01:46:30.713Z",
+ "updated": "2026-12-21T01:51:34.909Z",
  "byes": [
   {
    "seed": 11,
@@ -26,8 +26,8 @@
      "seed": 7,
      "team": "Pass Me The Puka",
      "realName": "Jaber",
-     "points": 93,
-     "proj": 106.76,
+     "points": 94.2,
+     "proj": 106.98,
      "result": "",
      "players": [
       {
@@ -35,11 +35,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "3:27 - 1st @ Min",
+       "game": "End of 1st @ Min",
        "pre": false,
-       "stats": "35 Pass Yds",
-       "pts": 1.4,
-       "proj": 15.16,
+       "stats": "65 Pass Yds",
+       "pts": 2.6,
+       "proj": 15.38,
        "proj0": 17.04,
        "inj": ""
       },
@@ -167,7 +167,7 @@
      "team": "Yes Coach",
      "realName": "Perri",
      "points": 113.5,
-     "proj": 121.68,
+     "proj": 121.1,
      "result": "",
      "players": [
       {
@@ -279,11 +279,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "MIN",
-       "game": "3:27 - 1st vs Det",
+       "game": "End of 1st vs Det",
        "pre": false,
        "stats": "1 PAT Made",
        "pts": 1,
-       "proj": 9.18,
+       "proj": 8.6,
        "proj0": 10.13,
        "inj": ""
       },
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 100.1,
-     "proj": 146.93,
+     "proj": 146.33,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIN",
-       "game": "3:27 - 1st vs Det",
+       "game": "End of 1st vs Det",
        "pre": false,
        "stats": "9 Rush Yds",
        "pts": 0.9,
-       "proj": 9.37,
+       "proj": 8.77,
        "proj0": 10.49,
        "inj": ""
       },
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 89.4,
-     "proj": 116.13,
+     "proj": 114.98,
      "result": "",
      "players": [
       {
@@ -502,11 +502,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "3:27 - 1st vs Det",
+       "game": "End of 1st vs Det",
        "pre": false,
        "stats": "2 Rec, 11 Rec Yds",
        "pts": 3.1,
-       "proj": 19.24,
+       "proj": 18.09,
        "proj0": 19.98,
        "inj": ""
       },
@@ -580,7 +580,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "3:27 - 1st vs Det",
+       "game": "End of 1st vs Det",
        "pre": false,
        "stats": "",
        "pts": 7,
