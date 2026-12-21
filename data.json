@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-21T04:01:14.340Z",
+ "updated": "2026-12-21T04:06:15.578Z",
  "byes": [
   {
    "seed": 11,
@@ -27,7 +27,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 98.28,
-     "proj": 99.11,
+     "proj": 98.87,
      "result": "",
      "players": [
       {
@@ -35,11 +35,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "3:26 - 4th @ Min",
+       "game": "2:04 - 4th @ Min",
        "pre": false,
        "stats": "167 Pass Yds",
        "pts": 6.68,
-       "proj": 7.51,
+       "proj": 7.27,
        "proj0": 17.04,
        "inj": ""
       },
@@ -166,8 +166,8 @@
      "seed": 10,
      "team": "Yes Coach",
      "realName": "Perri",
-     "points": 119.4,
-     "proj": 119.9,
+     "points": 120.4,
+     "proj": 120.75,
      "result": "",
      "players": [
       {
@@ -279,11 +279,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "MIN",
-       "game": "3:26 - 4th vs Det",
+       "game": "2:04 - 4th vs Det",
        "pre": false,
-       "stats": "2 PAT Made, 49 Total FG Yds",
-       "pts": 6.9,
-       "proj": 7.4,
+       "stats": "3 PAT Made, 49 Total FG Yds",
+       "pts": 7.9,
+       "proj": 8.25,
        "proj0": 10.13,
        "inj": ""
       },
@@ -314,8 +314,8 @@
      "seed": 8,
      "team": "Prevent D",
      "realName": "Drew",
-     "points": 105.6,
-     "proj": 145.76,
+     "points": 106.9,
+     "proj": 146.91,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "MIN",
-       "game": "3:26 - 4th vs Det",
+       "game": "2:04 - 4th vs Det",
        "pre": false,
-       "stats": "32 Rush Yds, 2 Rec, 12 Rec Yds",
-       "pts": 6.4,
-       "proj": 6.91,
+       "stats": "32 Rush Yds, 3 Rec, 15 Rec Yds",
+       "pts": 7.7,
+       "proj": 8.06,
        "proj0": 10.49,
        "inj": ""
       },
@@ -454,8 +454,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 97.4,
-     "proj": 108.96,
+     "points": 99.7,
+     "proj": 110.97,
      "result": "",
      "players": [
       {
@@ -502,11 +502,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "3:26 - 4th vs Det",
+       "game": "2:04 - 4th vs Det",
        "pre": false,
-       "stats": "7 Rec, 41 Rec Yds, 1 Rec TD",
-       "pts": 17.1,
-       "proj": 18.08,
+       "stats": "8 Rec, 54 Rec Yds, 1 Rec TD",
+       "pts": 19.4,
+       "proj": 20.09,
        "proj0": 19.98,
        "inj": ""
       },
@@ -580,7 +580,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "3:26 - 4th vs Det",
+       "game": "2:04 - 4th vs Det",
        "pre": false,
        "stats": "1 Sack",
        "pts": 1,
