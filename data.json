@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-22T04:02:40.435Z",
+ "updated": "2026-12-22T04:07:54.050Z",
  "byes": [
   {
    "seed": 11,
@@ -314,8 +314,8 @@
      "seed": 8,
      "team": "Prevent D",
      "realName": "Drew",
-     "points": 131.56,
-     "proj": 132.55,
+     "points": 133.16,
+     "proj": 134.05,
      "result": "",
      "players": [
       {
@@ -323,11 +323,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "KC",
-       "game": "2:00 - 4th vs Ne",
+       "game": "1:49 - 4th vs Ne",
        "pre": false,
-       "stats": "104 Pass Yds, 7 Rush Yds",
-       "pts": 4.86,
-       "proj": 5.46,
+       "stats": "109 Pass Yds, 21 Rush Yds",
+       "pts": 6.46,
+       "proj": 7,
        "proj0": 17.91,
        "inj": ""
       },
@@ -388,11 +388,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "KC",
-       "game": "2:00 - 4th vs Ne",
+       "game": "1:49 - 4th vs Ne",
        "pre": false,
        "stats": "5 Rec, 62 Rec Yds",
        "pts": 11.2,
-       "proj": 11.59,
+       "proj": 11.55,
        "proj0": 11.56,
        "inj": ""
       },
@@ -440,7 +440,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "KC",
-       "game": "2:00 - 4th vs Ne",
+       "game": "1:49 - 4th vs Ne",
        "pre": false,
        "stats": "4 Sack, 1 Fum Rec",
        "pts": 7,
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 102.4,
-     "proj": 102.74,
+     "proj": 102.71,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "KC",
-       "game": "2:00 - 4th vs Ne",
+       "game": "1:49 - 4th vs Ne",
        "pre": false,
        "stats": "2 Rec, 7 Rec Yds",
        "pts": 2.7,
-       "proj": 3.04,
+       "proj": 3.01,
        "proj0": 10.19,
        "inj": ""
       },
