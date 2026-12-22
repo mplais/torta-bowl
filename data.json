@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-22T10:02:31.199Z",
+ "updated": "2026-12-22T12:02:51.492Z",
  "byes": [
   {
    "seed": 11,
@@ -603,7 +603,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 0,
-     "proj": 135.31,
+     "proj": 133.85,
      "result": "",
      "players": []
     },
@@ -612,7 +612,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 114.09,
+     "proj": 112.82,
      "result": "",
      "players": []
     }
@@ -629,7 +629,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 133.27,
+     "proj": 126.3,
      "result": "",
      "players": []
     },
@@ -638,7 +638,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 0,
-     "proj": 125.41,
+     "proj": 121.16,
      "result": "",
      "players": []
     }
