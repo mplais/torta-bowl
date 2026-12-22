@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 15,
- "updated": "2026-12-22T03:12:41.982Z",
+ "updated": "2026-12-22T03:17:38.268Z",
  "byes": [
   {
    "seed": 11,
@@ -315,7 +315,7 @@
      "team": "Prevent D",
      "realName": "Drew",
      "points": 126.8,
-     "proj": 137.22,
+     "proj": 136.76,
      "result": "",
      "players": [
       {
@@ -323,11 +323,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "KC",
-       "game": "6:54 - 3rd vs Ne",
+       "game": "5:21 - 3rd vs Ne",
        "pre": false,
        "stats": "70 Pass Yds, 7 Rush Yds",
        "pts": 3.5,
-       "proj": 9.83,
+       "proj": 9.55,
        "proj0": 17.91,
        "inj": ""
       },
@@ -388,11 +388,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "KC",
-       "game": "6:54 - 3rd vs Ne",
+       "game": "5:21 - 3rd vs Ne",
        "pre": false,
        "stats": "3 Rec, 38 Rec Yds",
        "pts": 6.8,
-       "proj": 10.89,
+       "proj": 10.71,
        "proj0": 11.56,
        "inj": ""
       },
@@ -440,7 +440,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "KC",
-       "game": "6:54 - 3rd vs Ne",
+       "game": "5:21 - 3rd vs Ne",
        "pre": false,
        "stats": "2 Sack, 1 Fum Rec",
        "pts": 8,
@@ -455,7 +455,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 102.4,
-     "proj": 106,
+     "proj": 105.84,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "KC",
-       "game": "6:54 - 3rd vs Ne",
+       "game": "5:21 - 3rd vs Ne",
        "pre": false,
        "stats": "2 Rec, 7 Rec Yds",
        "pts": 2.7,
-       "proj": 6.3,
+       "proj": 6.14,
        "proj0": 10.19,
        "inj": ""
       },
