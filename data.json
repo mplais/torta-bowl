@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-23T00:03:43.231Z",
+ "updated": "2026-12-23T18:02:59.046Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 0,
-     "proj": 137.77,
+     "proj": 105,
      "result": "",
      "players": [
       {
@@ -384,19 +384,6 @@
        "inj": ""
       },
       {
-       "name": "C. Brown",
-       "pos": "RB",
-       "slot": "RB",
-       "nfl": "CIN",
-       "game": "Sat 1:30 PM @ Ind",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 16.42,
-       "proj0": 16.42,
-       "inj": "Q"
-      },
-      {
        "name": "D. Swift",
        "pos": "RB",
        "slot": "RB",
@@ -407,6 +394,19 @@
        "pts": 0,
        "proj": 13.4,
        "proj0": 13.4,
+       "inj": ""
+      },
+      {
+       "name": "E. Wilson",
+       "pos": "RB",
+       "slot": "RB",
+       "nfl": "SEA",
+       "game": "Fri 5:15 PM vs Lar",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       },
       {
@@ -449,19 +449,6 @@
        "inj": ""
       },
       {
-       "name": "Z. Charbonnet",
-       "pos": "RB",
-       "slot": "W/R/T",
-       "nfl": "SEA",
-       "game": "Fri 5:15 PM vs Lar",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 16.35,
-       "proj0": 16.35,
-       "inj": "Q"
-      },
-      {
        "name": "S. Diggs",
        "pos": "WR",
        "slot": "W/R/T",
@@ -473,6 +460,19 @@
        "proj": 13.3,
        "proj0": 13.3,
        "inj": "Q"
+      },
+      {
+       "name": "H. Wallace III",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "ARI",
+       "game": "Sun 10:00 AM @ No",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": null,
+       "proj0": null,
+       "inj": ""
       },
       {
        "name": "C. Little",
