@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-22T20:57:35.480Z",
+ "updated": "2026-12-23T00:03:43.231Z",
  "byes": [
   {
    "seed": 11,
@@ -472,7 +472,7 @@
        "pts": 0,
        "proj": 13.3,
        "proj0": 13.3,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "C. Little",
@@ -547,7 +547,7 @@
        "pts": 0,
        "proj": 7.57,
        "proj0": 7.57,
-       "inj": ""
+       "inj": "Q"
       },
       {
        "name": "L. Burden III",
