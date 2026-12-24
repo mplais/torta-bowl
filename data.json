@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-24T20:03:01.288Z",
+ "updated": "2026-12-24T22:03:01.426Z",
  "byes": [
   {
    "seed": 11,
@@ -472,7 +472,7 @@
        "pts": 0,
        "proj": 12.42,
        "proj0": 12.42,
-       "inj": "Q"
+       "inj": ""
       },
       {
        "name": "C. Little",
