@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-23T19:44:59.407Z",
+ "updated": "2026-12-24T02:02:58.378Z",
  "byes": [
   {
    "seed": 11,
@@ -423,16 +423,16 @@
        "inj": ""
       },
       {
-       "name": "R. Rice",
+       "name": "H. Wallace III",
        "pos": "WR",
        "slot": "WR",
-       "nfl": "KC",
-       "game": "Sun 1:25 PM vs Sf",
+       "nfl": "ARI",
+       "game": "Sun 10:00 AM @ No",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.2,
-       "proj0": 10.2,
+       "proj": 12.37,
+       "proj0": 12.37,
        "inj": ""
       },
       {
@@ -449,6 +449,19 @@
        "inj": ""
       },
       {
+       "name": "R. Rice",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "KC",
+       "game": "Sun 1:25 PM vs Sf",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 10.2,
+       "proj0": 10.2,
+       "inj": ""
+      },
+      {
        "name": "S. Diggs",
        "pos": "WR",
        "slot": "W/R/T",
@@ -460,19 +473,6 @@
        "proj": 12.57,
        "proj0": 12.57,
        "inj": "Q"
-      },
-      {
-       "name": "H. Wallace III",
-       "pos": "WR",
-       "slot": "W/R/T",
-       "nfl": "ARI",
-       "game": "Sun 10:00 AM @ No",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 12.37,
-       "proj0": 12.37,
-       "inj": ""
       },
       {
        "name": "C. Little",
