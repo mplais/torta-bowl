@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-25T02:31:30.128Z",
+ "updated": "2026-12-25T02:37:01.412Z",
  "byes": [
   {
    "seed": 11,
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 6.34,
-     "proj": 130.41,
+     "points": 7.38,
+     "proj": 131.14,
      "result": "",
      "players": [
       {
@@ -375,11 +375,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "HOU",
-       "game": "1:31 - 2nd @ Phi",
+       "game": "0:47 - 2nd @ Phi",
        "pre": false,
-       "stats": "41 Pass Yds, 1 Pass TD, 7 Rush Yds",
-       "pts": 6.34,
-       "proj": 15.17,
+       "stats": "52 Pass Yds, 1 Pass TD, 13 Rush Yds",
+       "pts": 7.38,
+       "proj": 15.9,
        "proj0": 16.85,
        "inj": ""
       },
