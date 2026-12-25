@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-25T02:56:17.851Z",
+ "updated": "2026-12-25T03:01:55.828Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 114.65,
+     "proj": 114.69,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.45,
-       "proj0": 19.45,
+       "proj": 19.48,
+       "proj0": 19.48,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 4.61,
-       "proj0": 4.61,
+       "proj": 4.62,
+       "proj0": 4.62,
        "inj": ""
       },
       {
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 7.38,
-     "proj": 130.8,
+     "points": 7.7,
+     "proj": 130.49,
      "result": "",
      "players": [
       {
@@ -375,11 +375,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "HOU",
-       "game": "14:19 - 3rd @ Phi",
+       "game": "12:39 - 3rd @ Phi",
        "pre": false,
-       "stats": "52 Pass Yds, 1 Pass TD, 13 Rush Yds",
-       "pts": 7.38,
-       "proj": 15.56,
+       "stats": "60 Pass Yds, 1 Pass TD, 13 Rush Yds",
+       "pts": 7.7,
+       "proj": 15.25,
        "proj0": 16.85,
        "inj": ""
       },
@@ -444,8 +444,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.22,
-       "proj0": 13.22,
+       "proj": 13.25,
+       "proj0": 13.25,
        "inj": ""
       },
       {
@@ -457,8 +457,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.18,
-       "proj0": 10.18,
+       "proj": 10.15,
+       "proj0": 10.15,
        "inj": ""
       },
       {
