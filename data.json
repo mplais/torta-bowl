@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-25T17:46:32.568Z",
+ "updated": "2026-12-25T18:03:24.154Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 0,
-     "proj": 139.14,
+     "proj": 129.46,
      "result": "",
      "players": [
       {
@@ -130,8 +130,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 20.77,
-       "proj0": 20.77,
+       "proj": 20.98,
+       "proj0": 20.98,
        "inj": ""
       },
       {
@@ -169,8 +169,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.68,
-       "proj0": 7.68,
+       "proj": 7.79,
+       "proj0": 7.79,
        "inj": ""
       },
       {
@@ -208,7 +208,7 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.58,
+       "proj": -4.42,
        "proj0": 5.58,
        "inj": ""
       }
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 114.52,
+     "proj": 114.68,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.5,
-       "proj0": 19.5,
+       "proj": 19.47,
+       "proj0": 19.47,
        "inj": ""
       },
       {
@@ -244,8 +244,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.1,
-       "proj0": 16.1,
+       "proj": 16.14,
+       "proj0": 16.14,
        "inj": ""
       },
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.5,
-       "proj0": 14.5,
+       "proj": 14.63,
+       "proj0": 14.63,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 4.6,
-       "proj0": 4.6,
+       "proj": 4.62,
+       "proj0": 4.62,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 14.06,
-     "proj": 127.52,
+     "proj": 127.67,
      "result": "",
      "players": [
       {
@@ -444,8 +444,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.25,
-       "proj0": 13.25,
+       "proj": 13.32,
+       "proj0": 13.32,
        "inj": ""
       },
       {
@@ -457,8 +457,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.19,
-       "proj0": 10.19,
+       "proj": 10.27,
+       "proj0": 10.27,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 0,
-     "proj": 139.58,
+     "proj": 139.69,
      "result": "",
      "players": [
       {
@@ -532,8 +532,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.2,
-       "proj0": 16.2,
+       "proj": 16.19,
+       "proj0": 16.19,
        "inj": ""
       },
       {
@@ -571,8 +571,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.03,
-       "proj0": 17.03,
+       "proj": 17.09,
+       "proj0": 17.09,
        "inj": ""
       },
       {
@@ -623,8 +623,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.4,
-       "proj0": 11.4,
+       "proj": 11.45,
+       "proj0": 11.45,
        "inj": ""
       },
       {
@@ -636,8 +636,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.81,
-       "proj0": 6.81,
+       "proj": 6.82,
+       "proj0": 6.82,
        "inj": ""
       }
      ]
