@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-25T20:42:56.056Z",
+ "updated": "2026-12-25T20:48:07.284Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 21.5,
-     "proj": 140,
+     "proj": 139.55,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "GB",
-       "game": "5:57 - 4th @ Chi",
+       "game": "3:51 - 4th @ Chi",
        "pre": false,
        "stats": "4 Rec, 65 Rec Yds, 1 Rec TD",
        "pts": 16.5,
-       "proj": 18.01,
+       "proj": 17.56,
        "proj0": 17.01,
        "inj": ""
       },
@@ -204,7 +204,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "GB",
-       "game": "5:57 - 4th @ Chi",
+       "game": "3:51 - 4th @ Chi",
        "pre": false,
        "stats": "3 Sack, 1 Fum Rec",
        "pts": 5,
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 35.66,
-     "proj": 136.94,
+     "proj": 136.59,
      "result": "",
      "players": [
       {
@@ -388,11 +388,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CHI",
-       "game": "5:57 - 4th vs Gb",
+       "game": "3:51 - 4th vs Gb",
        "pre": false,
        "stats": "59 Rush Yds, 2 Rush TD, 2 Rec, 17 Rec Yds",
        "pts": 21.6,
-       "proj": 22.8,
+       "proj": 22.45,
        "proj0": 13.55,
        "inj": ""
       },
@@ -423,16 +423,16 @@
        "inj": ""
       },
       {
-       "name": "H. Wallace III",
+       "name": "S. Diggs",
        "pos": "WR",
        "slot": "WR",
-       "nfl": "ARI",
-       "game": "Sun 10:00 AM @ No",
+       "nfl": "WAS",
+       "game": "Sat 5:00 PM @ Min",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.36,
-       "proj0": 12.36,
+       "proj": 12.54,
+       "proj0": 12.54,
        "inj": ""
       },
       {
@@ -449,6 +449,19 @@
        "inj": ""
       },
       {
+       "name": "H. Wallace III",
+       "pos": "WR",
+       "slot": "W/R/T",
+       "nfl": "ARI",
+       "game": "Sun 10:00 AM @ No",
+       "pre": true,
+       "stats": "",
+       "pts": 0,
+       "proj": 12.36,
+       "proj0": 12.36,
+       "inj": ""
+      },
+      {
        "name": "R. Rice",
        "pos": "WR",
        "slot": "W/R/T",
@@ -459,19 +472,6 @@
        "pts": 0,
        "proj": 10.27,
        "proj0": 10.27,
-       "inj": ""
-      },
-      {
-       "name": "S. Diggs",
-       "pos": "WR",
-       "slot": "W/R/T",
-       "nfl": "WAS",
-       "game": "Sat 5:00 PM @ Min",
-       "pre": true,
-       "stats": "",
-       "pts": 0,
-       "proj": 12.54,
-       "proj0": 12.54,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 17.96,
-     "proj": 119.53,
+     "proj": 118.43,
      "result": "",
      "players": [
       {
@@ -515,11 +515,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "CHI",
-       "game": "5:57 - 4th vs Gb",
+       "game": "3:51 - 4th vs Gb",
        "pre": false,
        "stats": "119 Pass Yds, 1 Pass TD, 8 Rush Yds, 1 Fum Lost",
        "pts": 7.56,
-       "proj": 9.27,
+       "proj": 8.76,
        "proj0": 19.27,
        "inj": ""
       },
@@ -554,11 +554,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "5:57 - 4th vs Gb",
+       "game": "3:51 - 4th vs Gb",
        "pre": false,
        "stats": "3 Rec, 22 Rec Yds",
        "pts": 5.2,
-       "proj": 6.4,
+       "proj": 6.05,
        "proj0": 13.52,
        "inj": ""
       },
@@ -580,11 +580,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "CHI",
-       "game": "5:57 - 4th vs Gb",
+       "game": "3:51 - 4th vs Gb",
        "pre": false,
        "stats": "3 Rec, 22 Rec Yds",
        "pts": 5.2,
-       "proj": 6.03,
+       "proj": 5.79,
        "proj0": 9.37,
        "inj": ""
       },
