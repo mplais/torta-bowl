@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-25T18:13:19.588Z",
+ "updated": "2026-12-25T18:19:57.715Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 10,
-     "proj": 142.91,
+     "proj": 141.87,
      "result": "",
      "players": [
       {
@@ -178,11 +178,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "GB",
-       "game": "12:10 - 1st @ Chi",
+       "game": "8:29 - 1st @ Chi",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 16.04,
+       "proj": 15,
        "proj0": 17.01,
        "inj": ""
       },
@@ -204,7 +204,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "GB",
-       "game": "12:10 - 1st @ Chi",
+       "game": "8:29 - 1st @ Chi",
        "pre": false,
        "stats": "",
        "pts": 10,
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 15.66,
-     "proj": 127.8,
+     "proj": 127.67,
      "result": "",
      "players": [
       {
@@ -388,11 +388,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "CHI",
-       "game": "12:10 - 1st vs Gb",
+       "game": "8:29 - 1st vs Gb",
        "pre": false,
        "stats": "16 Rush Yds",
        "pts": 1.6,
-       "proj": 13.68,
+       "proj": 13.55,
        "proj0": 13.55,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 0,
-     "proj": 137.3,
+     "points": 2.62,
+     "proj": 137.65,
      "result": "",
      "players": [
       {
@@ -515,12 +515,12 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "CHI",
-       "game": "12:10 - 1st vs Gb",
+       "game": "8:29 - 1st vs Gb",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 18.18,
-       "proj0": 19.28,
+       "stats": "8 Pass Yds, 5 Rush Yds",
+       "pts": 0.82,
+       "proj": 17.82,
+       "proj0": 19.27,
        "inj": ""
       },
       {
@@ -554,11 +554,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CHI",
-       "game": "12:10 - 1st vs Gb",
+       "game": "8:29 - 1st vs Gb",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 12.75,
+       "proj": 11.93,
        "proj0": 13.52,
        "inj": ""
       },
@@ -580,12 +580,12 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "CHI",
-       "game": "12:10 - 1st vs Gb",
+       "game": "8:29 - 1st vs Gb",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 8.53,
-       "proj0": 9.05,
+       "stats": "1 Rec, 8 Rec Yds",
+       "pts": 1.8,
+       "proj": 10.06,
+       "proj0": 9.37,
        "inj": ""
       },
       {
