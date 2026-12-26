@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T01:47:52.276Z",
+ "updated": "2026-12-26T01:53:34.422Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 36.46,
-     "proj": 134.43,
+     "proj": 134.19,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "1:09 - 1st vs Lar",
+       "game": "15:00 - 2nd vs Lar",
        "pre": false,
        "stats": "4 Rush Yds",
        "pts": 0.4,
-       "proj": 9.83,
+       "proj": 9.59,
        "proj0": 12.25,
        "inj": ""
       },
