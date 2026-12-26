@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T22:41:37.504Z",
+ "updated": "2026-12-26T22:46:45.946Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 34.5,
-     "proj": 137.69,
+     "proj": 137.13,
      "result": "",
      "players": [
       {
@@ -126,11 +126,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CIN",
-       "game": "2:00 - 2nd @ Ind",
+       "game": "1:00 - 2nd @ Ind",
        "pre": false,
        "stats": "3 Rec, 19 Rec Yds",
        "pts": 4.9,
-       "proj": 16.39,
+       "proj": 15.98,
        "proj0": 21.54,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:00 - 2nd @ Ind",
+       "game": "1:00 - 2nd @ Ind",
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 12.15,
+       "proj": 12,
        "proj0": 7.59,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 43.6,
-     "proj": 130.89,
+     "points": 49.2,
+     "proj": 135.97,
      "result": "",
      "players": [
       {
@@ -606,11 +606,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:00 - 2nd @ Ind",
+       "game": "1:00 - 2nd @ Ind",
        "pre": false,
        "stats": "108 Rush Yds, 1 Rush TD, 1 Rec, 25 Rec Yds",
        "pts": 20.3,
-       "proj": 28.72,
+       "proj": 28.42,
        "proj0": 15.79,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "2:00 - 2nd @ Ind",
+       "game": "1:00 - 2nd @ Ind",
        "pre": false,
-       "stats": "2 PAT Made, 35 Total FG Yds",
-       "pts": 5.5,
-       "proj": 11.71,
+       "stats": "2 PAT Made, 91 Total FG Yds",
+       "pts": 11.1,
+       "proj": 17.09,
        "proj0": 11.64,
        "inj": ""
       },
