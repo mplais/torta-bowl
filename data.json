@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T22:31:36.194Z",
+ "updated": "2026-12-26T22:36:38.029Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 34.5,
-     "proj": 138,
+     "proj": 137.96,
      "result": "",
      "players": [
       {
@@ -126,11 +126,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CIN",
-       "game": "2:55 - 2nd @ Ind",
+       "game": "2:34 - 2nd @ Ind",
        "pre": false,
        "stats": "3 Rec, 19 Rec Yds",
        "pts": 4.9,
-       "proj": 16.62,
+       "proj": 16.59,
        "proj0": 21.54,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:55 - 2nd @ Ind",
+       "game": "2:34 - 2nd @ Ind",
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 12.23,
+       "proj": 12.22,
        "proj0": 7.59,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 36.5,
-     "proj": 124.08,
+     "points": 43.6,
+     "proj": 131.15,
      "result": "",
      "players": [
       {
@@ -606,11 +606,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:55 - 2nd @ Ind",
+       "game": "2:34 - 2nd @ Ind",
        "pre": false,
-       "stats": "107 Rush Yds, 1 Rec, 25 Rec Yds",
-       "pts": 14.2,
-       "proj": 22.79,
+       "stats": "108 Rush Yds, 1 Rush TD, 1 Rec, 25 Rec Yds",
+       "pts": 20.3,
+       "proj": 28.87,
        "proj0": 15.79,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "2:55 - 2nd @ Ind",
+       "game": "2:34 - 2nd @ Ind",
        "pre": false,
-       "stats": "1 PAT Made, 35 Total FG Yds",
-       "pts": 4.5,
-       "proj": 10.83,
+       "stats": "2 PAT Made, 35 Total FG Yds",
+       "pts": 5.5,
+       "proj": 11.82,
        "proj0": 11.64,
        "inj": ""
       },
