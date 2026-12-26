@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T00:53:18.649Z",
+ "updated": "2026-12-26T01:03:19.405Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 21.5,
-     "proj": 138.41,
+     "proj": 138.01,
      "result": "",
      "players": [
       {
@@ -104,8 +104,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.26,
-       "proj0": 19.26,
+       "proj": 19.28,
+       "proj0": 19.28,
        "inj": ""
       },
       {
@@ -117,8 +117,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.25,
-       "proj0": 10.25,
+       "proj": 9.82,
+       "proj0": 9.82,
        "inj": ""
       },
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.77,
-       "proj0": 13.77,
+       "proj": 14.12,
+       "proj0": 14.12,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.45,
-       "proj0": 16.45,
+       "proj": 16.11,
+       "proj0": 16.11,
        "inj": ""
       },
       {
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 13.6,
-     "proj": 112.41,
+     "proj": 112.99,
      "result": "",
      "players": [
       {
@@ -231,8 +231,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.74,
-       "proj0": 19.74,
+       "proj": 19.64,
+       "proj0": 19.64,
        "inj": ""
       },
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.64,
-       "proj0": 14.64,
+       "proj": 14.61,
+       "proj0": 14.61,
        "inj": ""
       },
       {
@@ -270,8 +270,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.18,
-       "proj0": 15.18,
+       "proj": 15.81,
+       "proj0": 15.81,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 4.7,
-       "proj0": 4.7,
+       "proj": 4.78,
+       "proj0": 4.78,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 36.06,
-     "proj": 136.53,
+     "proj": 136.85,
      "result": "",
      "players": [
       {
@@ -405,8 +405,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.27,
-       "proj0": 12.27,
+       "proj": 12.25,
+       "proj0": 12.25,
        "inj": ""
       },
       {
@@ -444,8 +444,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.6,
-       "proj0": 13.6,
+       "proj": 14.13,
+       "proj0": 14.13,
        "inj": ""
       },
       {
@@ -457,8 +457,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.37,
-       "proj0": 12.37,
+       "proj": 12.16,
+       "proj0": 12.16,
        "inj": ""
       },
       {
@@ -470,8 +470,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.3,
-       "proj0": 10.3,
+       "proj": 10.32,
+       "proj0": 10.32,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 17.8,
-     "proj": 115.61,
+     "proj": 115.53,
      "result": "",
      "players": [
       {
@@ -532,8 +532,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.06,
-       "proj0": 16.06,
+       "proj": 16.09,
+       "proj0": 16.09,
        "inj": ""
       },
       {
@@ -545,8 +545,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.57,
-       "proj0": 14.57,
+       "proj": 14.47,
+       "proj0": 14.47,
        "inj": ""
       },
       {
@@ -571,8 +571,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.1,
-       "proj0": 17.1,
+       "proj": 17.07,
+       "proj0": 17.07,
        "inj": ""
       },
       {
@@ -597,8 +597,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 13.14,
-       "proj0": 13.14,
+       "proj": 13.16,
+       "proj0": 13.16,
        "inj": ""
       },
       {
