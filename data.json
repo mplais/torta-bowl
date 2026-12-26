@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T02:27:49.451Z",
+ "updated": "2026-12-26T02:33:07.324Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 13.6,
-     "proj": 112.99,
+     "proj": 113.01,
      "result": "",
      "players": [
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.61,
-       "proj0": 14.61,
+       "proj": 14.63,
+       "proj0": 14.63,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 44.06,
-     "proj": 139.13,
+     "proj": 138.84,
      "result": "",
      "players": [
       {
@@ -401,11 +401,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "SEA",
-       "game": "1:57 - 2nd vs Lar",
+       "game": "0:44 - 2nd vs Lar",
        "pre": false,
        "stats": "63 Rush Yds, 1 Rec, 7 Rec Yds",
        "pts": 8,
-       "proj": 14.53,
+       "proj": 14.27,
        "proj0": 12.25,
        "inj": ""
       },
@@ -483,8 +483,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.59,
-       "proj0": 11.59,
+       "proj": 11.56,
+       "proj0": 11.56,
        "inj": ""
       },
       {
