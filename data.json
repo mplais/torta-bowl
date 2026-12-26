@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T21:56:26.628Z",
+ "updated": "2026-12-26T22:01:39.555Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 29.6,
-     "proj": 141.5,
+     "proj": 139.86,
      "result": "",
      "players": [
       {
@@ -126,12 +126,12 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CIN",
-       "game": "4:09 - 1st @ Ind",
+       "game": "2:13 - 1st @ Ind",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 17.93,
-       "proj0": 21.88,
+       "proj": 16.72,
+       "proj0": 21.54,
        "inj": ""
       },
       {
@@ -165,12 +165,12 @@
        "pos": "TE",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "4:09 - 1st @ Ind",
+       "game": "2:13 - 1st @ Ind",
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 14.42,
-       "proj0": 7.71,
+       "proj": 13.99,
+       "proj0": 7.59,
        "inj": ""
       },
       {
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 13.6,
-     "proj": 112.43,
+     "proj": 112.46,
      "result": "",
      "players": [
       {
@@ -270,8 +270,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.26,
-       "proj0": 16.26,
+       "proj": 16.24,
+       "proj0": 16.24,
        "inj": ""
       },
       {
@@ -296,8 +296,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.38,
-       "proj0": 8.38,
+       "proj": 8.43,
+       "proj0": 8.43,
        "inj": ""
       },
       {
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 49.96,
-     "proj": 137.97,
+     "proj": 137.94,
      "result": "",
      "players": [
       {
@@ -431,8 +431,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.22,
-       "proj0": 12.22,
+       "proj": 12.19,
+       "proj0": 12.19,
        "inj": ""
       },
       {
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 24.7,
-     "proj": 120.03,
+     "points": 29.8,
+     "proj": 120.25,
      "result": "",
      "players": [
       {
@@ -532,8 +532,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.03,
-       "proj0": 16.03,
+       "proj": 16,
+       "proj0": 16,
        "inj": ""
       },
       {
@@ -606,12 +606,12 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "4:09 - 1st @ Ind",
+       "game": "2:13 - 1st @ Ind",
        "pre": false,
-       "stats": "59 Rush Yds",
-       "pts": 5.9,
-       "proj": 19.02,
-       "proj0": 16.02,
+       "stats": "75 Rush Yds, 1 Rec, 25 Rec Yds",
+       "pts": 11,
+       "proj": 19.75,
+       "proj0": 15.79,
        "inj": ""
       },
       {
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "4:09 - 1st @ Ind",
+       "game": "2:13 - 1st @ Ind",
        "pre": false,
        "stats": "1 PAT Made",
        "pts": 1,
-       "proj": 10.54,
+       "proj": 10.04,
        "proj0": 11.64,
        "inj": ""
       },
@@ -636,8 +636,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 6.78,
-       "proj0": 6.78,
+       "proj": 6.8,
+       "proj0": 6.8,
        "inj": ""
       }
      ]
