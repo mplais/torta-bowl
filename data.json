@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T04:22:31.198Z",
+ "updated": "2026-12-26T18:03:49.286Z",
  "byes": [
   {
    "seed": 11,
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 49.96,
-     "proj": 138.27,
+     "proj": 140.79,
      "result": "",
      "players": [
       {
@@ -462,17 +462,17 @@
        "inj": ""
       },
       {
-       "name": "R. Rice",
-       "pos": "WR",
+       "name": "C. Brown",
+       "pos": "RB",
        "slot": "W/R/T",
-       "nfl": "KC",
-       "game": "Sun 1:25 PM vs Sf",
+       "nfl": "CIN",
+       "game": "Sat 1:30 PM @ Ind",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 10.3,
-       "proj0": 10.3,
-       "inj": ""
+       "proj": 12.82,
+       "proj0": 12.82,
+       "inj": "Q"
       },
       {
        "name": "C. Little",
