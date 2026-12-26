@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T22:21:23.811Z",
+ "updated": "2026-12-26T22:26:28.823Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 31.1,
-     "proj": 137.14,
+     "proj": 136.1,
      "result": "",
      "players": [
       {
@@ -126,11 +126,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CIN",
-       "game": "8:19 - 2nd @ Ind",
+       "game": "5:44 - 2nd @ Ind",
        "pre": false,
        "stats": "1 Rec, 5 Rec Yds",
        "pts": 1.5,
-       "proj": 15.1,
+       "proj": 14.33,
        "proj0": 21.54,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "8:19 - 2nd @ Ind",
+       "game": "5:44 - 2nd @ Ind",
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 12.89,
+       "proj": 12.62,
        "proj0": 7.59,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 34.2,
-     "proj": 124.18,
+     "proj": 123.19,
      "result": "",
      "players": [
       {
@@ -606,11 +606,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "8:19 - 2nd @ Ind",
+       "game": "5:44 - 2nd @ Ind",
        "pre": false,
        "stats": "84 Rush Yds, 1 Rec, 25 Rec Yds",
        "pts": 11.9,
-       "proj": 21.87,
+       "proj": 21.3,
        "proj0": 15.79,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "8:19 - 2nd @ Ind",
+       "game": "5:44 - 2nd @ Ind",
        "pre": false,
        "stats": "1 PAT Made, 35 Total FG Yds",
        "pts": 4.5,
-       "proj": 11.85,
+       "proj": 11.43,
        "proj0": 11.64,
        "inj": ""
       },
