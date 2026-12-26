@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T00:23:09.919Z",
+ "updated": "2026-12-26T00:28:29.150Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 13.6,
-     "proj": 113.4,
+     "proj": 113.13,
      "result": "",
      "players": [
       {
@@ -240,11 +240,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "BUF",
-       "game": "3:35 - 4th @ Den",
+       "game": "2:53 - 4th @ Den",
        "pre": false,
        "stats": "56 Rush Yds, 4 Rec, 40 Rec Yds",
        "pts": 13.6,
-       "proj": 14.56,
+       "proj": 14.29,
        "proj0": 16.15,
        "inj": ""
       },
