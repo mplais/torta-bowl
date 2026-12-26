@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T00:17:56.142Z",
+ "updated": "2026-12-26T00:23:09.919Z",
  "byes": [
   {
    "seed": 11,
@@ -240,7 +240,7 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "BUF",
-       "game": "3:44 - 4th @ Den",
+       "game": "3:35 - 4th @ Den",
        "pre": false,
        "stats": "56 Rush Yds, 4 Rec, 40 Rec Yds",
        "pts": 13.6,
