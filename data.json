@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-26T23:45:52.781Z",
+ "updated": "2026-12-26T23:50:55.365Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 43.6,
-     "proj": 139.76,
+     "proj": 139.34,
      "result": "",
      "players": [
       {
@@ -126,11 +126,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CIN",
-       "game": "2:31 - 3rd @ Ind",
+       "game": "2:19 - 3rd @ Ind",
        "pre": false,
        "stats": "5 Rec, 30 Rec Yds, 1 Rec TD",
        "pts": 14,
-       "proj": 20.29,
+       "proj": 19.98,
        "proj0": 21.54,
        "inj": ""
       },
@@ -165,11 +165,11 @@
        "pos": "TE",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:31 - 3rd @ Ind",
+       "game": "2:19 - 3rd @ Ind",
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 10.32,
+       "proj": 10.21,
        "proj0": 7.59,
        "inj": ""
       },
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 52.9,
-     "proj": 133.57,
+     "points": 53.6,
+     "proj": 133.88,
      "result": "",
      "players": [
       {
@@ -606,11 +606,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "CIN",
-       "game": "2:31 - 3rd @ Ind",
+       "game": "2:19 - 3rd @ Ind",
        "pre": false,
-       "stats": "124 Rush Yds, 1 Rush TD, 2 Rec, 26 Rec Yds",
-       "pts": 23,
-       "proj": 27.61,
+       "stats": "131 Rush Yds, 1 Rush TD, 2 Rec, 26 Rec Yds",
+       "pts": 23.7,
+       "proj": 28.09,
        "proj0": 15.79,
        "inj": ""
       },
@@ -619,11 +619,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "2:31 - 3rd @ Ind",
+       "game": "2:19 - 3rd @ Ind",
        "pre": false,
        "stats": "3 PAT Made, 91 Total FG Yds",
        "pts": 12.1,
-       "proj": 15.5,
+       "proj": 15.33,
        "proj0": 11.64,
        "inj": ""
       },
