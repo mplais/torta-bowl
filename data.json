@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T18:14:23.771Z",
+ "updated": "2026-12-27T18:19:18.562Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 50,
-     "proj": 134.87,
+     "proj": 134.6,
      "result": "",
      "players": [
       {
@@ -113,11 +113,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "ARI",
-       "game": "11:30 - 1st @ No",
+       "game": "11:12 - 1st @ No",
        "pre": false,
        "stats": "11 Rush Yds",
        "pts": 1.1,
-       "proj": 10.58,
+       "proj": 10.55,
        "proj0": 10.12,
        "inj": ""
       },
@@ -139,11 +139,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "LAC",
-       "game": "8:29 - 1st @ Mia",
+       "game": "7:30 - 1st @ Mia",
        "pre": false,
        "stats": "1 Rec, 17 Rec Yds",
        "pts": 2.7,
-       "proj": 15.34,
+       "proj": 15.15,
        "proj0": 14.38,
        "inj": ""
       },
@@ -152,11 +152,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "ARI",
-       "game": "11:30 - 1st @ No",
+       "game": "11:12 - 1st @ No",
        "pre": false,
        "stats": "1 Rec, 16 Rec Yds",
        "pts": 2.6,
-       "proj": 17.81,
+       "proj": 17.76,
        "proj0": 16.24,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 19.2,
-     "proj": 106.08,
+     "proj": 106.78,
      "result": "",
      "players": [
       {
@@ -257,8 +257,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.32,
-       "proj0": 14.32,
+       "proj": 14.34,
+       "proj0": 14.34,
        "inj": ""
       },
       {
@@ -266,11 +266,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "CAR",
-       "game": "11:47 - 1st @ Pit",
+       "game": "10:50 - 1st @ Pit",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 14.74,
+       "proj": 14.49,
        "proj0": 15.57,
        "inj": ""
       },
@@ -318,11 +318,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "CLE",
-       "game": "11:11 - 1st @ Bal",
+       "game": "10:15 - 1st @ Bal",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 4.65,
+       "proj": 4.6,
        "proj0": 5,
        "inj": ""
       },
@@ -331,11 +331,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "TB",
-       "game": "8:41 - 1st @ Atl",
+       "game": "7:18 - 1st @ Atl",
        "pre": false,
-       "stats": "",
-       "pts": 0,
-       "proj": 8.5,
+       "stats": "1 PAT Made",
+       "pts": 1,
+       "proj": 9.48,
        "proj0": 9.75,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 70.56,
-     "proj": 118.27,
+     "proj": 118.3,
      "result": "",
      "players": [
       {
@@ -453,11 +453,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "ARI",
-       "game": "11:30 - 1st @ No",
+       "game": "11:12 - 1st @ No",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 11.4,
+       "proj": 11.37,
        "proj0": 12.17,
        "inj": ""
       },
@@ -483,8 +483,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 11.51,
-       "proj0": 11.51,
+       "proj": 11.57,
+       "proj0": 11.57,
        "inj": ""
       },
       {
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 78.4,
-     "proj": 134.11,
+     "proj": 133.91,
      "result": "",
      "players": [
       {
@@ -528,11 +528,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "TB",
-       "game": "8:41 - 1st @ Atl",
+       "game": "7:18 - 1st @ Atl",
        "pre": false,
        "stats": "10 Rush Yds",
        "pts": 1,
-       "proj": 14.85,
+       "proj": 14.82,
        "proj0": 15.89,
        "inj": ""
       },
@@ -541,11 +541,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "LAC",
-       "game": "8:29 - 1st @ Mia",
+       "game": "7:30 - 1st @ Mia",
        "pre": false,
        "stats": "20 Rush Yds",
        "pts": 2,
-       "proj": 14.34,
+       "proj": 14.16,
        "proj0": 14.04,
        "inj": ""
       },
@@ -571,8 +571,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.1,
-       "proj0": 17.1,
+       "proj": 17.15,
+       "proj0": 17.15,
        "inj": ""
       },
       {
@@ -606,11 +606,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "NO",
-       "game": "11:30 - 1st vs Ari",
+       "game": "11:12 - 1st vs Ari",
        "pre": false,
        "stats": "7 Rush Yds, 1 Rec, 2 Rec Yds",
        "pts": 1.9,
-       "proj": 14.32,
+       "proj": 14.28,
        "proj0": 13.26,
        "inj": ""
       },
@@ -632,7 +632,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "TB",
-       "game": "8:41 - 1st @ Atl",
+       "game": "7:18 - 1st @ Atl",
        "pre": false,
        "stats": "",
        "pts": 10,
