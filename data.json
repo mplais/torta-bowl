@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T01:06:04.580Z",
+ "updated": "2026-12-27T01:11:35.978Z",
  "byes": [
   {
    "seed": 11,
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 49.96,
-     "proj": 137.88,
+     "points": 59.96,
+     "proj": 127.87,
      "result": "",
      "players": [
       {
@@ -495,8 +495,8 @@
        "game": "Sat 5:00 PM vs Was",
        "pre": true,
        "stats": "",
-       "pts": 0,
-       "proj": 8.12,
+       "pts": 10,
+       "proj": -1.89,
        "proj0": 8.12,
        "inj": ""
       }
