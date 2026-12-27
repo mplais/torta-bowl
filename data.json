@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T22:28:42.759Z",
+ "updated": "2026-12-27T22:33:27.326Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 83.1,
-     "proj": 117.15,
+     "proj": 116.9,
      "result": "",
      "players": [
       {
@@ -191,11 +191,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "SF",
-       "game": "3:44 - 2nd @ Kc",
+       "game": "1:57 - 2nd @ Kc",
        "pre": false,
        "stats": "74 Total FG Yds",
        "pts": 7.4,
-       "proj": 12.46,
+       "proj": 12.21,
        "proj0": 9.03,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Dyke Lanes",
      "realName": "Louis",
-     "points": 63.22,
-     "proj": 112.51,
+     "points": 63.82,
+     "proj": 112.42,
      "result": "",
      "players": [
       {
@@ -227,11 +227,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "SF",
-       "game": "3:44 - 2nd @ Kc",
+       "game": "1:57 - 2nd @ Kc",
        "pre": false,
-       "stats": "98 Pass Yds, 1 Int",
-       "pts": 2.92,
-       "proj": 13.85,
+       "stats": "98 Pass Yds, 1 Int, 6 Rush Yds",
+       "pts": 3.52,
+       "proj": 13.9,
        "proj0": 19.49,
        "inj": ""
       },
@@ -305,11 +305,11 @@
        "pos": "RB",
        "slot": "W/R/T",
        "nfl": "SF",
-       "game": "3:44 - 2nd @ Kc",
+       "game": "1:57 - 2nd @ Kc",
        "pre": false,
        "stats": "1 Rush Yds",
        "pts": 0.1,
-       "proj": 2.77,
+       "proj": 2.63,
        "proj0": 4.76,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 88.26,
-     "proj": 113.73,
+     "proj": 113.03,
      "result": "",
      "players": [
       {
@@ -440,11 +440,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "SF",
-       "game": "3:44 - 2nd @ Kc",
+       "game": "1:57 - 2nd @ Kc",
        "pre": false,
        "stats": "1 Rec, 5 Rec Yds",
        "pts": 1.5,
-       "proj": 9.59,
+       "proj": 9.18,
        "proj0": 14.43,
        "inj": ""
       },
@@ -466,11 +466,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "KC",
-       "game": "3:44 - 2nd vs Sf",
+       "game": "1:57 - 2nd vs Sf",
        "pre": false,
        "stats": "4 Rec, 32 Rec Yds",
        "pts": 7.2,
-       "proj": 12.99,
+       "proj": 12.7,
        "proj0": 10.32,
        "inj": ""
       },
