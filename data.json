@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T02:15:52.870Z",
+ "updated": "2026-12-27T02:20:51.617Z",
  "byes": [
   {
    "seed": 11,
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Dyke Lanes",
      "realName": "Louis",
-     "points": 15.9,
-     "proj": 110.56,
+     "points": 18.2,
+     "proj": 112.82,
      "result": "",
      "players": [
       {
@@ -292,11 +292,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "WAS",
-       "game": "2:00 - 2nd @ Min",
+       "game": "1:43 - 2nd @ Min",
        "pre": false,
-       "stats": "1 Rec, 13 Rec Yds",
-       "pts": 2.3,
-       "proj": 6.79,
+       "stats": "2 Rec, 26 Rec Yds",
+       "pts": 4.6,
+       "proj": 9.05,
        "proj0": 8.42,
        "inj": ""
       },
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 70.06,
-     "proj": 135.11,
+     "points": 67.06,
+     "proj": 131.96,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "2:00 - 2nd vs Was",
+       "game": "1:43 - 2nd vs Was",
        "pre": false,
        "stats": "2 Rec, 24 Rec Yds",
        "pts": 4.4,
-       "proj": 14.79,
+       "proj": 14.69,
        "proj0": 19.47,
        "inj": ""
       },
@@ -427,11 +427,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "WAS",
-       "game": "2:00 - 2nd @ Min",
+       "game": "1:43 - 2nd @ Min",
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds",
        "pts": 1.7,
-       "proj": 8.18,
+       "proj": 8.13,
        "proj0": 12.15,
        "inj": ""
       },
@@ -492,11 +492,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "2:00 - 2nd vs Was",
+       "game": "1:43 - 2nd vs Was",
        "pre": false,
        "stats": "2 Sack, 1 Blk Kick",
-       "pts": 14,
-       "proj": 14,
+       "pts": 11,
+       "proj": 11,
        "proj0": 8.12,
        "inj": ""
       }
