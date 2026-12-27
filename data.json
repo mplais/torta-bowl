@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T03:10:32.765Z",
+ "updated": "2026-12-27T03:15:36.817Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 18.2,
-     "proj": 111.12,
+     "proj": 110.79,
      "result": "",
      "players": [
       {
@@ -292,11 +292,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "WAS",
-       "game": "4:58 - 3rd @ Min",
+       "game": "2:38 - 3rd @ Min",
        "pre": false,
        "stats": "2 Rec, 26 Rec Yds",
        "pts": 4.6,
-       "proj": 7.3,
+       "proj": 6.97,
        "proj0": 8.42,
        "inj": ""
       },
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 64.06,
-     "proj": 122.32,
+     "points": 67.56,
+     "proj": 123.59,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "4:58 - 3rd vs Was",
+       "game": "2:38 - 3rd vs Was",
        "pre": false,
-       "stats": "2 Rec, 24 Rec Yds",
-       "pts": 4.4,
-       "proj": 10.64,
+       "stats": "3 Rec, 29 Rec Yds",
+       "pts": 5.9,
+       "proj": 11.38,
        "proj0": 19.47,
        "inj": ""
       },
@@ -427,11 +427,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "WAS",
-       "game": "4:58 - 3rd @ Min",
+       "game": "2:38 - 3rd @ Min",
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds",
        "pts": 1.7,
-       "proj": 5.59,
+       "proj": 5.12,
        "proj0": 12.15,
        "inj": ""
       },
@@ -492,11 +492,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "4:58 - 3rd vs Was",
+       "game": "2:38 - 3rd vs Was",
        "pre": false,
-       "stats": "2 Sack, 1 Blk Kick",
-       "pts": 8,
-       "proj": 8,
+       "stats": "4 Sack, 1 Blk Kick",
+       "pts": 10,
+       "proj": 9,
        "proj0": 8.12,
        "inj": ""
       }
