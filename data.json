@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T03:25:53.743Z",
+ "updated": "2026-12-27T03:30:49.026Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 18.2,
-     "proj": 110.25,
+     "proj": 110.13,
      "result": "",
      "players": [
       {
@@ -292,11 +292,11 @@
        "pos": "TE",
        "slot": "TE",
        "nfl": "WAS",
-       "game": "13:43 - 4th @ Min",
+       "game": "12:11 - 4th @ Min",
        "pre": false,
        "stats": "2 Rec, 26 Rec Yds",
        "pts": 4.6,
-       "proj": 6.43,
+       "proj": 6.31,
        "proj0": 8.42,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 67.56,
-     "proj": 122.54,
+     "proj": 122.11,
      "result": "",
      "players": [
       {
@@ -414,11 +414,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "MIN",
-       "game": "13:43 - 4th vs Was",
+       "game": "12:11 - 4th vs Was",
        "pre": false,
        "stats": "3 Rec, 29 Rec Yds",
        "pts": 5.9,
-       "proj": 10.12,
+       "proj": 9.85,
        "proj0": 19.47,
        "inj": ""
       },
@@ -427,11 +427,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "WAS",
-       "game": "13:43 - 4th @ Min",
+       "game": "12:11 - 4th @ Min",
        "pre": false,
        "stats": "1 Rec, 7 Rec Yds",
        "pts": 1.7,
-       "proj": 4.33,
+       "proj": 4.17,
        "proj0": 12.15,
        "inj": ""
       },
@@ -492,7 +492,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "MIN",
-       "game": "13:43 - 4th vs Was",
+       "game": "12:11 - 4th vs Was",
        "pre": false,
        "stats": "4 Sack, 1 Blk Kick",
        "pts": 10,
