@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T17:47:08.435Z",
+ "updated": "2026-12-27T18:03:35.582Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 43.6,
-     "proj": 131.85,
+     "proj": 131.88,
      "result": "",
      "players": [
       {
@@ -91,8 +91,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.45,
-       "proj0": 19.45,
+       "proj": 19.46,
+       "proj0": 19.46,
        "inj": ""
       },
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.36,
-       "proj0": 14.36,
+       "proj": 14.38,
+       "proj0": 14.38,
        "inj": ""
       },
       {
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 18.2,
-     "proj": 108.45,
+     "proj": 108.51,
      "result": "",
      "players": [
       {
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14,
-       "proj0": 14,
+       "proj": 14.06,
+       "proj0": 14.06,
        "inj": ""
       },
       {
@@ -506,8 +506,8 @@
      "seed": 11,
      "team": "GayVeyon Henderson",
      "realName": "PL",
-     "points": 63.5,
-     "proj": 130.57,
+     "points": 73.5,
+     "proj": 120.6,
      "result": "",
      "players": [
       {
@@ -545,8 +545,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.01,
-       "proj0": 14.01,
+       "proj": 14.04,
+       "proj0": 14.04,
        "inj": ""
       },
       {
@@ -635,8 +635,8 @@
        "game": "Sun 10:00 AM @ Atl",
        "pre": true,
        "stats": "",
-       "pts": 0,
-       "proj": 6.81,
+       "pts": 10,
+       "proj": -3.19,
        "proj0": 6.81,
        "inj": ""
       }
