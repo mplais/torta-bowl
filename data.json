@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T21:18:30.752Z",
+ "updated": "2026-12-27T21:23:25.112Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 73.5,
-     "proj": 119.24,
+     "proj": 118.49,
      "result": "",
      "players": [
       {
@@ -100,11 +100,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "TEN",
-       "game": "9:11 - 1st @ Lv",
+       "game": "7:26 - 1st @ Lv",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 17.2,
+       "proj": 16.45,
        "proj0": 19.05,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 60.2,
-     "proj": 120.79,
+     "proj": 120.5,
      "result": "",
      "players": [
       {
@@ -318,11 +318,11 @@
        "pos": "WR",
        "slot": "W/R/T",
        "nfl": "CLE",
-       "game": "7:34 - OT @ Bal",
+       "game": "3:31 - OT @ Bal",
        "pre": false,
        "stats": "1 Rec, 12 Rec Yds",
        "pts": 2.2,
-       "proj": 2.78,
+       "proj": 2.49,
        "proj0": 5,
        "inj": ""
       },
