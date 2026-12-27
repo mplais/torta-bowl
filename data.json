@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-27T00:21:13.754Z",
+ "updated": "2026-12-27T00:23:36.144Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 43.6,
-     "proj": 135.06,
+     "proj": 134.77,
      "result": "",
      "players": [
       {
@@ -130,7 +130,7 @@
        "pre": false,
        "stats": "5 Rec, 30 Rec Yds, 1 Rec TD",
        "pts": 14,
-       "proj": 16.82,
+       "proj": 16.6,
        "proj0": 21.54,
        "inj": ""
       },
@@ -169,7 +169,7 @@
        "pre": false,
        "stats": "1 Rec, 11 Rec Yds, 1 Rec TD",
        "pts": 8.1,
-       "proj": 9.09,
+       "proj": 9.02,
        "proj0": 7.59,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 63.5,
-     "proj": 139.81,
+     "proj": 139.54,
      "result": "",
      "players": [
       {
@@ -610,7 +610,7 @@
        "pre": false,
        "stats": "137 Rush Yds, 1 Rush TD, 3 Rec, 29 Rec Yds, 1 Rec TD",
        "pts": 31.6,
-       "proj": 33.67,
+       "proj": 33.51,
        "proj0": 15.79,
        "inj": ""
       },
@@ -623,7 +623,7 @@
        "pre": false,
        "stats": "5 PAT Made, 91 Total FG Yds",
        "pts": 14.1,
-       "proj": 15.62,
+       "proj": 15.51,
        "proj0": 11.63,
        "inj": ""
       },
