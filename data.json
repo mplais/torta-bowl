@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-28T04:33:29.869Z",
+ "updated": "2026-12-28T04:38:23.352Z",
  "byes": [
   {
    "seed": 11,
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 71.74,
-     "proj": 93.41,
+     "proj": 93.09,
      "result": "",
      "players": [
       {
@@ -253,11 +253,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DAL",
-       "game": "2:00 - 4th vs Jax",
+       "game": "Final (L) 24-30 vs Jax",
        "pre": false,
        "stats": "42 Rush Yds, 1 Rec, 7 Rec Yds",
        "pts": 5.9,
-       "proj": 6.22,
+       "proj": 14.41,
        "proj0": 14.41,
        "inj": ""
       },
@@ -359,7 +359,7 @@
   {
    "week": 16,
    "game": 2,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -367,8 +367,8 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 122.76,
-     "proj": 123.02,
-     "result": "",
+     "proj": 122.76,
+     "result": "W",
      "players": [
       {
        "name": "C. Stroud",
@@ -479,11 +479,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "JAX",
-       "game": "2:00 - 4th @ Dal",
+       "game": "Final (W) 30-24 @ Dal",
        "pre": false,
        "stats": "3 PAT Made, 159 Total FG Yds",
        "pts": 18.9,
-       "proj": 19.16,
+       "proj": 11.64,
        "proj0": 11.64,
        "inj": ""
       },
@@ -507,8 +507,8 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 114.3,
-     "proj": 114.68,
-     "result": "",
+     "proj": 114.3,
+     "result": "L",
      "players": [
       {
        "name": "C. Williams",
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "JAX",
-       "game": "2:00 - 4th @ Dal",
+       "game": "Final (W) 30-24 @ Dal",
        "pre": false,
        "stats": "1 Rec, 4 Rec Yds",
        "pts": 1.4,
-       "proj": 1.78,
+       "proj": 17.49,
        "proj0": 17.49,
        "inj": ""
       },
@@ -660,9 +660,9 @@
      "players": []
     },
     {
-     "seed": null,
-     "team": "Loser of Wk 16 Game 2",
-     "realName": "",
+     "seed": 11,
+     "team": "GayVeyon Henderson",
+     "realName": "PL",
      "points": null,
      "proj": null,
      "result": "",
