@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-28T02:58:11.817Z",
+ "updated": "2026-12-28T03:03:03.545Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 105.5,
-     "proj": 125.01,
+     "proj": 125.02,
      "result": "",
      "players": [
       {
@@ -91,8 +91,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.51,
-       "proj0": 19.51,
+       "proj": 19.52,
+       "proj0": 19.52,
        "inj": ""
       },
       {
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 68.84,
-     "proj": 97.41,
+     "proj": 97.39,
      "result": "",
      "players": [
       {
@@ -253,11 +253,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DAL",
-       "game": "0:10 - 2nd vs Jax",
+       "game": "Halftime vs Jax",
        "pre": false,
        "stats": "30 Rush Yds",
        "pts": 3,
-       "proj": 10.24,
+       "proj": 10.2,
        "proj0": 14.41,
        "inj": ""
       },
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 14.08,
-       "proj0": 14.08,
+       "proj": 14.09,
+       "proj0": 14.09,
        "inj": ""
       },
       {
@@ -348,8 +348,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 7.25,
-       "proj0": 7.25,
+       "proj": 7.26,
+       "proj0": 7.26,
        "inj": ""
       }
      ]
@@ -366,8 +366,8 @@
      "seed": 9,
      "team": "Injured Reserve",
      "realName": "Christian",
-     "points": 111.36,
-     "proj": 117.21,
+     "points": 116.36,
+     "proj": 122.18,
      "result": "",
      "players": [
       {
@@ -479,11 +479,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
-       "stats": "2 PAT Made, 55 Total FG Yds",
-       "pts": 7.5,
-       "proj": 13.35,
+       "stats": "2 PAT Made, 105 Total FG Yds",
+       "pts": 12.5,
+       "proj": 18.32,
        "proj0": 11.64,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 114.3,
-     "proj": 123.09,
+     "proj": 123.05,
      "result": "",
      "players": [
       {
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "JAX",
-       "game": "0:10 - 2nd @ Dal",
+       "game": "Halftime @ Dal",
        "pre": false,
        "stats": "1 Rec, 4 Rec Yds",
        "pts": 1.4,
-       "proj": 10.19,
+       "proj": 10.15,
        "proj0": 17.49,
        "inj": ""
       },
