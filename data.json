@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-28T00:13:52.266Z",
+ "updated": "2026-12-28T00:18:44.028Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 105.5,
-     "proj": 125.26,
+     "proj": 125.15,
      "result": "",
      "players": [
       {
@@ -195,7 +195,7 @@
        "pre": false,
        "stats": "115 Total FG Yds",
        "pts": 11.5,
-       "proj": 11.79,
+       "proj": 11.68,
        "proj0": 9.03,
        "inj": ""
       },
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Dyke Lanes",
      "realName": "Louis",
-     "points": 67.84,
-     "proj": 104.34,
+     "points": 65.84,
+     "proj": 102.03,
      "result": "",
      "players": [
       {
@@ -229,9 +229,9 @@
        "nfl": "SF",
        "game": "1:56 - 4th @ Kc",
        "pre": false,
-       "stats": "206 Pass Yds, 2 Int, 4 Rush Yds",
-       "pts": 6.64,
-       "proj": 7.27,
+       "stats": "206 Pass Yds, 2 Int, 4 Rush Yds, 1 Fum Lost",
+       "pts": 4.64,
+       "proj": 5.02,
        "proj0": 19.49,
        "inj": ""
       },
@@ -309,7 +309,7 @@
        "pre": false,
        "stats": "10 Rush Yds",
        "pts": 1,
-       "proj": 1.15,
+       "proj": 1.09,
        "proj0": 4.76,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 103.86,
-     "proj": 116.28,
+     "proj": 115.96,
      "result": "",
      "players": [
       {
@@ -444,7 +444,7 @@
        "pre": false,
        "stats": "2 Rec, 27 Rec Yds",
        "pts": 4.7,
-       "proj": 5.17,
+       "proj": 4.98,
        "proj0": 14.43,
        "inj": ""
       },
@@ -470,7 +470,7 @@
        "pre": false,
        "stats": "8 Rec, 56 Rec Yds, 1 Rec TD",
        "pts": 19.6,
-       "proj": 19.93,
+       "proj": 19.8,
        "proj0": 10.32,
        "inj": ""
       },
