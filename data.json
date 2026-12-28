@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-28T01:53:42.812Z",
+ "updated": "2026-12-28T01:58:27.731Z",
  "byes": [
   {
    "seed": 11,
@@ -218,8 +218,8 @@
      "seed": 12,
      "team": "Dyke Lanes",
      "realName": "Louis",
-     "points": 66.34,
-     "proj": 99.62,
+     "points": 66.74,
+     "proj": 99.6,
      "result": "",
      "players": [
       {
@@ -253,11 +253,11 @@
        "pos": "RB",
        "slot": "RB",
        "nfl": "DAL",
-       "game": "4:45 - 1st vs Jax",
+       "game": "3:32 - 1st vs Jax",
        "pre": false,
-       "stats": "5 Rush Yds",
-       "pts": 0.5,
-       "proj": 12.45,
+       "stats": "9 Rush Yds",
+       "pts": 0.9,
+       "proj": 12.43,
        "proj0": 14.41,
        "inj": ""
       },
@@ -367,7 +367,7 @@
      "team": "Injured Reserve",
      "realName": "Christian",
      "points": 105.86,
-     "proj": 115.51,
+     "proj": 115.17,
      "result": "",
      "players": [
       {
@@ -479,11 +479,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "JAX",
-       "game": "4:45 - 1st @ Dal",
+       "game": "3:32 - 1st @ Dal",
        "pre": false,
        "stats": "2 PAT Made",
        "pts": 2,
-       "proj": 11.65,
+       "proj": 11.31,
        "proj0": 11.64,
        "inj": ""
       },
@@ -507,7 +507,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 112.9,
-     "proj": 127.4,
+     "proj": 126.9,
      "result": "",
      "players": [
       {
@@ -567,11 +567,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "JAX",
-       "game": "4:45 - 1st @ Dal",
+       "game": "3:32 - 1st @ Dal",
        "pre": false,
        "stats": "",
        "pts": 0,
-       "proj": 14.5,
+       "proj": 14,
        "proj0": 17.49,
        "inj": ""
       },
