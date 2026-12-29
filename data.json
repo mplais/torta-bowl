@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-29T04:22:15.864Z",
+ "updated": "2026-12-29T04:27:18.617Z",
  "byes": [
   {
    "seed": 11,
@@ -71,7 +71,7 @@
   {
    "week": 16,
    "game": 1,
-   "status": "Live",
+   "status": "Final",
    "kickoff": "",
    "sides": [
     {
@@ -79,19 +79,19 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 118.5,
-     "proj": 118.51,
-     "result": "",
+     "proj": 118.5,
+     "result": "W",
      "players": [
       {
        "name": "J. Goff",
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "0:02 - 4th vs Nyg",
+       "game": "Final (W) 17-10 vs Nyg",
        "pre": false,
        "stats": "275 Pass Yds, 1 Pass TD, 1 Fum Lost",
        "pts": 13,
-       "proj": 13.01,
+       "proj": 19.8,
        "proj0": 19.8,
        "inj": ""
       },
@@ -219,8 +219,8 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 93.74,
-     "proj": 93.75,
-     "result": "",
+     "proj": 93.74,
+     "result": "L",
      "players": [
       {
        "name": "B. Purdy",
@@ -279,11 +279,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DET",
-       "game": "0:02 - 4th vs Nyg",
+       "game": "Final (W) 17-10 vs Nyg",
        "pre": false,
        "stats": "6 Rush Yds, 6 Rec, 94 Rec Yds",
        "pts": 16,
-       "proj": 16.01,
+       "proj": 14.96,
        "proj0": 14.96,
        "inj": ""
       },
@@ -344,11 +344,11 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "DET",
-       "game": "0:02 - 4th vs Nyg",
+       "game": "Final (W) 17-10 vs Nyg",
        "pre": false,
        "stats": "2 Sack",
        "pts": 6,
-       "proj": 6,
+       "proj": 7.35,
        "proj0": 7.35,
        "inj": ""
       }
@@ -651,9 +651,9 @@
    "kickoff": "",
    "sides": [
     {
-     "seed": null,
-     "team": "Loser of Wk 16 Game 1",
-     "realName": "",
+     "seed": 12,
+     "team": "Dyke Lanes",
+     "realName": "Louis",
      "points": null,
      "proj": null,
      "result": "",
