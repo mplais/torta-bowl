@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-29T02:17:47.989Z",
+ "updated": "2026-12-29T02:22:34.900Z",
  "byes": [
   {
    "seed": 11,
@@ -79,7 +79,7 @@
      "team": "Pass Me The Puka",
      "realName": "Jaber",
      "points": 114.06,
-     "proj": 126.44,
+     "proj": 125.62,
      "result": "",
      "players": [
       {
@@ -87,11 +87,11 @@
        "pos": "QB",
        "slot": "QB",
        "nfl": "DET",
-       "game": "7:31 - 2nd vs Nyg",
+       "game": "5:41 - 2nd vs Nyg",
        "pre": false,
        "stats": "114 Pass Yds, 1 Pass TD",
        "pts": 8.56,
-       "proj": 20.94,
+       "proj": 20.12,
        "proj0": 19.8,
        "inj": ""
       },
@@ -219,7 +219,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 90.14,
-     "proj": 99.49,
+     "proj": 98.88,
      "result": "",
      "players": [
       {
@@ -279,11 +279,11 @@
        "pos": "WR",
        "slot": "WR",
        "nfl": "DET",
-       "game": "7:31 - 2nd vs Nyg",
+       "game": "5:41 - 2nd vs Nyg",
        "pre": false,
        "stats": "3 Rec, 54 Rec Yds",
        "pts": 8.4,
-       "proj": 17.75,
+       "proj": 17.14,
        "proj0": 14.96,
        "inj": ""
       },
@@ -344,7 +344,7 @@
        "pos": "DEF",
        "slot": "DEF",
        "nfl": "DET",
-       "game": "7:31 - 2nd vs Nyg",
+       "game": "5:41 - 2nd vs Nyg",
        "pre": false,
        "stats": "",
        "pts": 10,
