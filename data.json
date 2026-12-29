@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 16,
- "updated": "2026-12-29T16:03:36.255Z",
+ "updated": "2026-12-29T18:02:53.406Z",
  "byes": [
   {
    "seed": 11,
@@ -655,7 +655,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 112.1,
+     "proj": 112.28,
      "result": "",
      "players": []
     },
@@ -664,7 +664,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 0,
-     "proj": 121.33,
+     "proj": 118.9,
      "result": "",
      "players": []
     }
