@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 17,
- "updated": "2026-12-30T05:21:59.048Z",
+ "updated": "2026-12-30T10:03:17.017Z",
  "byes": [
   {
    "seed": 11,
@@ -271,7 +271,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 0,
-     "proj": 132.1,
+     "proj": 126.98,
      "result": "",
      "players": [
       {
@@ -392,16 +392,16 @@
        "inj": ""
       },
       {
-       "name": "Buccaneers",
+       "name": "Bills",
        "pos": "DEF",
        "slot": "DEF",
-       "nfl": "TB",
-       "game": "Sun 10:00 AM vs Lar",
+       "nfl": "BUF",
+       "game": "Sun 10:00 AM @ Mia",
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.12,
-       "proj0": 5.12,
+       "proj": null,
+       "proj0": null,
        "inj": ""
       }
      ]
