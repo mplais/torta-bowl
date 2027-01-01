@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 17,
- "updated": "2027-01-01T03:00:39.011Z",
+ "updated": "2027-01-01T03:05:03.141Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 125.03,
+     "proj": 125.22,
      "result": "",
      "players": [
       {
@@ -208,8 +208,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 8.2,
-       "proj0": 8.2,
+       "proj": 8.46,
+       "proj0": 8.46,
        "inj": ""
       },
       {
@@ -221,8 +221,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.02,
-       "proj0": 17.02,
+       "proj": 16.96,
+       "proj0": 16.96,
        "inj": ""
       },
       {
@@ -234,8 +234,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 5.15,
-       "proj0": 5.15,
+       "proj": 5.14,
+       "proj0": 5.14,
        "inj": ""
       },
       {
@@ -271,7 +271,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 7.3,
-     "proj": 137.31,
+     "proj": 137.38,
      "result": "",
      "players": [
       {
@@ -283,8 +283,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 19.7,
-       "proj0": 19.7,
+       "proj": 19.68,
+       "proj0": 19.68,
        "inj": ""
       },
       {
@@ -309,8 +309,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.17,
-       "proj0": 12.17,
+       "proj": 12.16,
+       "proj0": 12.16,
        "inj": ""
       },
       {
@@ -322,8 +322,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 12.98,
-       "proj0": 12.98,
+       "proj": 12.96,
+       "proj0": 12.96,
        "inj": ""
       },
       {
@@ -335,8 +335,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 18.61,
-       "proj0": 18.61,
+       "proj": 18.66,
+       "proj0": 18.66,
        "inj": ""
       },
       {
@@ -361,8 +361,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 15.03,
-       "proj0": 15.03,
+       "proj": 15.79,
+       "proj0": 15.79,
        "inj": ""
       },
       {
@@ -383,11 +383,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "14:54 - 3rd vs Bal",
+       "game": "11:14 - 3rd vs Bal",
        "pre": false,
        "stats": "2 PAT Made, 53 Total FG Yds",
        "pts": 7.3,
-       "proj": 12.57,
+       "proj": 11.88,
        "proj0": 10.79,
        "inj": ""
       },
