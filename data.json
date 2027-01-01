@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 17,
- "updated": "2027-01-01T02:30:05.061Z",
+ "updated": "2027-01-01T02:35:33.222Z",
  "byes": [
   {
    "seed": 11,
@@ -131,7 +131,7 @@
      "team": "Dyke Lanes",
      "realName": "Louis",
      "points": 0,
-     "proj": 125.1,
+     "proj": 125.03,
      "result": "",
      "players": [
       {
@@ -143,8 +143,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 21.66,
-       "proj0": 21.66,
+       "proj": 21.61,
+       "proj0": 21.61,
        "inj": ""
       },
       {
@@ -156,8 +156,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 16.52,
-       "proj0": 16.52,
+       "proj": 16.51,
+       "proj0": 16.51,
        "inj": ""
       },
       {
@@ -221,8 +221,8 @@
        "pre": true,
        "stats": "",
        "pts": 0,
-       "proj": 17.03,
-       "proj0": 17.03,
+       "proj": 17.02,
+       "proj0": 17.02,
        "inj": ""
       },
       {
@@ -271,7 +271,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 6.3,
-     "proj": 136.77,
+     "proj": 136.68,
      "result": "",
      "players": [
       {
@@ -383,11 +383,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "1:53 - 2nd vs Bal",
+       "game": "1:48 - 2nd vs Bal",
        "pre": false,
        "stats": "1 PAT Made, 53 Total FG Yds",
        "pts": 6.3,
-       "proj": 12.03,
+       "proj": 11.94,
        "proj0": 10.79,
        "inj": ""
       },
