@@ -2,7 +2,7 @@
  "title": "Torta Bowl",
  "league": "Meda Boys",
  "week": 17,
- "updated": "2027-01-01T03:40:11.786Z",
+ "updated": "2027-01-01T03:45:08.924Z",
  "byes": [
   {
    "seed": 11,
@@ -271,7 +271,7 @@
      "team": "GayVeyon Henderson",
      "realName": "PL",
      "points": 17.2,
-     "proj": 144.96,
+     "proj": 144.8,
      "result": "",
      "players": [
       {
@@ -383,11 +383,11 @@
        "pos": "K",
        "slot": "K",
        "nfl": "CIN",
-       "game": "13:18 - 4th vs Bal",
+       "game": "11:45 - 4th vs Bal",
        "pre": false,
        "stats": "2 PAT Made, 152 Total FG Yds",
        "pts": 17.2,
-       "proj": 19.46,
+       "proj": 19.3,
        "proj0": 10.79,
        "inj": ""
       },
